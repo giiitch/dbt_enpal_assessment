@@ -1,0 +1,18 @@
+version: 2
+
+seeds:
+ - name: seed_map_activity_stage
+   description: >
+    Manual mapping of sales-call activity types to their sub-step position
+    in the sales funnel. Used to attribute completed sales-call activities
+    to a KPI and funnel step, alongside the main pipeline stage changes.
+   columns:
+     - name: activity_type_key
+       description: Key identifying the sales-call activity type, matches stg_activity.activity_type_key.
+       tests: [not_null, unique]
+     - name: kpi_name
+       description: Name of the funnel stage reached.
+       tests: [not_null]
+     - name: funnel_step
+       description: Numeric position of the stage within the sales funnel.
+       tests: [not_null]

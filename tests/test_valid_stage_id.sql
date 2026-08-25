@@ -1,0 +1,9 @@
+-- Test: every stage_id in stg_deal_changes must exist in stg_stages
+
+SELECT
+    dc.*
+FROM {{ ref('stg_deal_changes') }} dc
+LEFT JOIN {{ ref('stg_stages') }} s
+    ON dc.new_value::INT = s.stage_id
+WHERE changed_field_key = 'stage_id'
+    AND s.stage_id IS NULL

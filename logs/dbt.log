@@ -1,0 +1,2594 @@
+[0m15:57:18.833970 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002243D645D30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002243AF20A50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002243FFDF890>]}
+
+
+============================== 15:57:18.837626 | 66dccdce-93e3-47cf-9b14-380f0525eda3 ==============================
+[0m15:57:18.837626 [info ] [MainThread]: Running with dbt=1.12.2
+[0m15:57:18.838358 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Gita\\Desktop\\enpal_assessment\\dbt_enpal_assessment', 'invocation_command': 'dbt seed', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Gita\\Desktop\\enpal_assessment\\dbt_enpal_assessment\\logs'}
+[0m15:57:18.998288 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '66dccdce-93e3-47cf-9b14-380f0525eda3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002243FF5AD70>]}
+[0m15:57:19.048246 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '66dccdce-93e3-47cf-9b14-380f0525eda3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002243E23C8D0>]}
+[0m15:57:19.049146 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m15:57:19.240675 [debug] [MainThread]: checksum: 0e6846b09f68273d8c1b3d8edd9a17de16751a0e567b05bd6fc8134997966ce7, vars: {}, profile: enpal_assessment_project, target: dev, version: 1.12.2
+[0m15:57:19.308013 [info ] [MainThread]: Unable to do partial parsing because of a version mismatch
+[0m15:57:19.308581 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '66dccdce-93e3-47cf-9b14-380f0525eda3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002244006DD50>]}
+[0m15:57:20.511835 [warn ] [MainThread]: [[33mWARNING[0m][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `accepted_values` defined on
+'int_deal_change_stage' in package 'enpal_assessment_project'
+(models\intermediate\schema_int.yml). Arguments to generic tests should be
+nested under the `arguments` property.
+[0m15:57:20.512790 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '66dccdce-93e3-47cf-9b14-380f0525eda3', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022440FFEE40>]}
+[0m15:57:20.766233 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '66dccdce-93e3-47cf-9b14-380f0525eda3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022440B0E350>]}
+[0m15:57:20.871277 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Gita\Desktop\enpal_assessment\dbt_enpal_assessment\target\manifest.json
+[0m15:57:20.873786 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Gita\Desktop\enpal_assessment\dbt_enpal_assessment\target\semantic_manifest.json
+[0m15:57:20.887705 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Gita\Desktop\enpal_assessment\dbt_enpal_assessment\target\osi_document.json
+[0m15:57:20.898850 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '66dccdce-93e3-47cf-9b14-380f0525eda3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224411EBA00>]}
+[0m15:57:20.899232 [info ] [MainThread]: Found 8 models, 45 data tests, 1 seed, 5 sources, 477 macros
+[0m15:57:20.899700 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '66dccdce-93e3-47cf-9b14-380f0525eda3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022441193410>]}
+[0m15:57:20.901597 [info ] [MainThread]: 
+[0m15:57:20.902097 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m15:57:20.902587 [info ] [MainThread]: 
+[0m15:57:20.903567 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m15:57:20.904325 [debug] [ThreadPool]: Acquiring new postgres connection 'list_postgres'
+[0m15:57:20.952212 [debug] [ThreadPool]: Using postgres connection "list_postgres"
+[0m15:57:20.952563 [debug] [ThreadPool]: On list_postgres: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "connection_name": "list_postgres"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m15:57:20.952783 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:57:20.974767 [debug] [ThreadPool]: SQL status: SELECT 4 in 0.022 seconds
+[0m15:57:20.975927 [debug] [ThreadPool]: On list_postgres: Close
+[0m15:57:20.977164 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_postgres, now create_postgres_public_pipedrive_analytics)
+[0m15:57:20.977631 [debug] [ThreadPool]: Creating schema "database: "postgres"
+schema: "public_pipedrive_analytics"
+"
+[0m15:57:20.981144 [debug] [ThreadPool]: Using postgres connection "create_postgres_public_pipedrive_analytics"
+[0m15:57:20.981403 [debug] [ThreadPool]: On create_postgres_public_pipedrive_analytics: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "connection_name": "create_postgres_public_pipedrive_analytics"} */
+create schema if not exists "public_pipedrive_analytics"
+[0m15:57:20.981636 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m15:57:20.994516 [debug] [ThreadPool]: SQL status: CREATE SCHEMA in 0.013 seconds
+[0m15:57:20.995768 [debug] [ThreadPool]: On create_postgres_public_pipedrive_analytics: COMMIT
+[0m15:57:20.996092 [debug] [ThreadPool]: Using postgres connection "create_postgres_public_pipedrive_analytics"
+[0m15:57:20.996324 [debug] [ThreadPool]: On create_postgres_public_pipedrive_analytics: COMMIT
+[0m15:57:20.998990 [debug] [ThreadPool]: SQL status: COMMIT in 0.002 seconds
+[0m15:57:20.999276 [debug] [ThreadPool]: On create_postgres_public_pipedrive_analytics: Close
+[0m15:57:21.004180 [debug] [ThreadPool]: Acquiring new postgres connection 'list_postgres_public_pipedrive_analytics'
+[0m15:57:21.008485 [debug] [ThreadPool]: Using postgres connection "list_postgres_public_pipedrive_analytics"
+[0m15:57:21.008769 [debug] [ThreadPool]: On list_postgres_public_pipedrive_analytics: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "connection_name": "list_postgres_public_pipedrive_analytics"} */
+select
+      'postgres' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public_pipedrive_analytics'
+    union all
+    select
+      'postgres' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public_pipedrive_analytics'
+    union all
+    select
+      'postgres' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public_pipedrive_analytics'
+    union all
+    select distinct
+     'postgres' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'public_pipedrive_analytics'
+  
+[0m15:57:21.009064 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:57:21.032600 [debug] [ThreadPool]: SQL status: SELECT 0 in 0.023 seconds
+[0m15:57:21.033558 [debug] [ThreadPool]: On list_postgres_public_pipedrive_analytics: ROLLBACK
+[0m15:57:21.034248 [debug] [ThreadPool]: On list_postgres_public_pipedrive_analytics: Close
+[0m15:57:21.037553 [debug] [MainThread]: Using postgres connection "master"
+[0m15:57:21.037867 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m15:57:21.038136 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:57:21.064481 [debug] [MainThread]: SQL status: SELECT 0 in 0.026 seconds
+[0m15:57:21.065623 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '66dccdce-93e3-47cf-9b14-380f0525eda3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002243B1B4F70>]}
+[0m15:57:21.066034 [debug] [MainThread]: On master: ROLLBACK
+[0m15:57:21.066936 [debug] [MainThread]: On master: COMMIT
+[0m15:57:21.067365 [debug] [MainThread]: Using postgres connection "master"
+[0m15:57:21.067686 [debug] [MainThread]: On master: COMMIT
+[0m15:57:21.069175 [debug] [MainThread]: SQL status: COMMIT in 0.001 seconds
+[0m15:57:21.069456 [debug] [MainThread]: On master: Close
+[0m15:57:21.072258 [debug] [Thread-1 (]: Began running node seed.enpal_assessment_project.seed_map_activity_stage
+[0m15:57:21.072675 [info ] [Thread-1 (]: 1 of 1 START seed file public_pipedrive_analytics.seed_map_activity_stage ...... [RUN]
+[0m15:57:21.073195 [debug] [Thread-1 (]: Acquiring new postgres connection 'seed.enpal_assessment_project.seed_map_activity_stage'
+[0m15:57:21.073466 [debug] [Thread-1 (]: Began compiling node seed.enpal_assessment_project.seed_map_activity_stage
+[0m15:57:21.073800 [debug] [Thread-1 (]: Began executing node seed.enpal_assessment_project.seed_map_activity_stage
+[0m15:57:21.093895 [debug] [Thread-1 (]: Using postgres connection "seed.enpal_assessment_project.seed_map_activity_stage"
+[0m15:57:21.094205 [debug] [Thread-1 (]: On seed.enpal_assessment_project.seed_map_activity_stage: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "seed.enpal_assessment_project.seed_map_activity_stage"} */
+
+    create table "postgres"."public_pipedrive_analytics"."seed_map_activity_stage" ("activity_type_key" text,"kpi_name" text,"funnel_step" float8)
+  
+[0m15:57:21.094444 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m15:57:21.112248 [debug] [Thread-1 (]: SQL status: CREATE TABLE in 0.018 seconds
+[0m15:57:21.126110 [debug] [Thread-1 (]: Using postgres connection "seed.enpal_assessment_project.seed_map_activity_stage"
+[0m15:57:21.126487 [debug] [Thread-1 (]: On seed.enpal_assessment_project.seed_map_activity_stage: 
+          insert into "postgres"."public_pipedrive_analytics"."seed_map_activity_stage" ("activity_type_key", "kpi_name", "funnel_step") values
+          (%s,%s,%s),(%s,%s,%s)
+      ...
+[0m15:57:21.128138 [debug] [Thread-1 (]: SQL status: INSERT 0 2 in 0.001 seconds
+[0m15:57:21.132470 [debug] [Thread-1 (]: Writing runtime SQL for node "seed.enpal_assessment_project.seed_map_activity_stage"
+[0m15:57:21.150645 [debug] [Thread-1 (]: On seed.enpal_assessment_project.seed_map_activity_stage: COMMIT
+[0m15:57:21.151324 [debug] [Thread-1 (]: Using postgres connection "seed.enpal_assessment_project.seed_map_activity_stage"
+[0m15:57:21.151745 [debug] [Thread-1 (]: On seed.enpal_assessment_project.seed_map_activity_stage: COMMIT
+[0m15:57:21.156123 [debug] [Thread-1 (]: SQL status: COMMIT in 0.004 seconds
+[0m15:57:21.157703 [debug] [Thread-1 (]: On seed.enpal_assessment_project.seed_map_activity_stage: Close
+[0m15:57:21.159314 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '66dccdce-93e3-47cf-9b14-380f0525eda3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002244255E210>]}
+[0m15:57:21.159756 [info ] [Thread-1 (]: 1 of 1 OK loaded seed file public_pipedrive_analytics.seed_map_activity_stage .. [[32mINSERT 2[0m in 0.09s]
+[0m15:57:21.160752 [debug] [Thread-1 (]: Finished running node seed.enpal_assessment_project.seed_map_activity_stage
+[0m15:57:21.162457 [debug] [MainThread]: On master: COMMIT
+[0m15:57:21.162711 [debug] [MainThread]: Using postgres connection "master"
+[0m15:57:21.162959 [debug] [MainThread]: On master: COMMIT
+[0m15:57:21.163295 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m15:57:21.188882 [debug] [MainThread]: SQL status: COMMIT in 0.025 seconds
+[0m15:57:21.189298 [debug] [MainThread]: On master: Close
+[0m15:57:21.189749 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m15:57:21.190002 [debug] [MainThread]: Connection 'create_postgres_public_pipedrive_analytics' was properly closed.
+[0m15:57:21.190193 [debug] [MainThread]: Connection 'list_postgres_public_pipedrive_analytics' was properly closed.
+[0m15:57:21.190381 [debug] [MainThread]: Connection 'seed.enpal_assessment_project.seed_map_activity_stage' was properly closed.
+[0m15:57:21.190647 [info ] [MainThread]: 
+[0m15:57:21.191123 [info ] [MainThread]: Finished running 1 seed in 0 hours 0 minutes and 0.29 seconds (0.29s).
+[0m15:57:21.191965 [debug] [MainThread]: Command end result
+[0m15:57:21.228959 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Gita\Desktop\enpal_assessment\dbt_enpal_assessment\target\manifest.json
+[0m15:57:21.231630 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Gita\Desktop\enpal_assessment\dbt_enpal_assessment\target\semantic_manifest.json
+[0m15:57:21.234259 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Gita\Desktop\enpal_assessment\dbt_enpal_assessment\target\osi_document.json
+[0m15:57:21.240520 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Gita\Desktop\enpal_assessment\dbt_enpal_assessment\target\run_results.json
+[0m15:57:21.240784 [info ] [MainThread]: 
+[0m15:57:21.241378 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m15:57:21.241928 [info ] [MainThread]: 
+[0m15:57:21.242530 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m15:57:21.243058 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingArgumentsPropertyInGenericTestDeprecation: 4 occurrences
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m15:57:21.243835 [debug] [MainThread]: Command `dbt seed` succeeded at 15:57:21.243753 after 2.54 seconds
+[0m15:57:21.244104 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022441119650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224411E0450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022440031E80>]}
+[0m15:57:21.244368 [debug] [MainThread]: Flushing usage events
+[0m15:57:21.846778 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:57:30.060456 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EAD01B5D30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EACDA90A50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EAD2B4F890>]}
+
+
+============================== 15:57:30.063829 | 67f647f8-7ac8-4329-a6d6-524d1b6fb984 ==============================
+[0m15:57:30.063829 [info ] [MainThread]: Running with dbt=1.12.2
+[0m15:57:30.064519 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Gita\\Desktop\\enpal_assessment\\dbt_enpal_assessment', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt build', 'log_path': 'C:\\Users\\Gita\\Desktop\\enpal_assessment\\dbt_enpal_assessment\\logs'}
+[0m15:57:30.202952 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '67f647f8-7ac8-4329-a6d6-524d1b6fb984', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EAD2AC6D70>]}
+[0m15:57:30.257369 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '67f647f8-7ac8-4329-a6d6-524d1b6fb984', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EAD0DAC8D0>]}
+[0m15:57:30.258283 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m15:57:30.433377 [debug] [MainThread]: checksum: 0e6846b09f68273d8c1b3d8edd9a17de16751a0e567b05bd6fc8134997966ce7, vars: {}, profile: enpal_assessment_project, target: dev, version: 1.12.2
+[0m15:57:30.564749 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m15:57:30.565221 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m15:57:30.565624 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m15:57:30.576001 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '67f647f8-7ac8-4329-a6d6-524d1b6fb984', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EAD35F3550>]}
+[0m15:57:30.728545 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Gita\Desktop\enpal_assessment\dbt_enpal_assessment\target\manifest.json
+[0m15:57:30.731167 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Gita\Desktop\enpal_assessment\dbt_enpal_assessment\target\semantic_manifest.json
+[0m15:57:30.746640 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Gita\Desktop\enpal_assessment\dbt_enpal_assessment\target\osi_document.json
+[0m15:57:30.770226 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '67f647f8-7ac8-4329-a6d6-524d1b6fb984', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EAD3736E40>]}
+[0m15:57:30.770619 [info ] [MainThread]: Found 8 models, 45 data tests, 1 seed, 5 sources, 477 macros
+[0m15:57:30.775873 [info ] [MainThread]: 
+[0m15:57:30.776611 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m15:57:30.777242 [info ] [MainThread]: 
+[0m15:57:30.777820 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m15:57:30.781130 [debug] [ThreadPool]: Acquiring new postgres connection 'list_postgres'
+[0m15:57:30.827973 [debug] [ThreadPool]: Using postgres connection "list_postgres"
+[0m15:57:30.828364 [debug] [ThreadPool]: On list_postgres: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "connection_name": "list_postgres"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m15:57:30.828654 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:57:30.869267 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.041 seconds
+[0m15:57:30.870648 [debug] [ThreadPool]: On list_postgres: Close
+[0m15:57:30.872948 [debug] [ThreadPool]: Acquiring new postgres connection 'list_postgres_public_pipedrive_analytics'
+[0m15:57:30.877360 [debug] [ThreadPool]: Using postgres connection "list_postgres_public_pipedrive_analytics"
+[0m15:57:30.877642 [debug] [ThreadPool]: On list_postgres_public_pipedrive_analytics: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "connection_name": "list_postgres_public_pipedrive_analytics"} */
+select
+      'postgres' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public_pipedrive_analytics'
+    union all
+    select
+      'postgres' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public_pipedrive_analytics'
+    union all
+    select
+      'postgres' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public_pipedrive_analytics'
+    union all
+    select distinct
+     'postgres' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'public_pipedrive_analytics'
+  
+[0m15:57:30.877885 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:57:30.896764 [debug] [ThreadPool]: SQL status: SELECT 1 in 0.019 seconds
+[0m15:57:30.898108 [debug] [ThreadPool]: On list_postgres_public_pipedrive_analytics: ROLLBACK
+[0m15:57:30.898922 [debug] [ThreadPool]: On list_postgres_public_pipedrive_analytics: Close
+[0m15:57:30.903061 [debug] [MainThread]: Using postgres connection "master"
+[0m15:57:30.903382 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m15:57:30.903711 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:57:30.927614 [debug] [MainThread]: SQL status: SELECT 0 in 0.024 seconds
+[0m15:57:30.928826 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '67f647f8-7ac8-4329-a6d6-524d1b6fb984', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EAD37A7230>]}
+[0m15:57:30.929278 [debug] [MainThread]: On master: ROLLBACK
+[0m15:57:30.930110 [debug] [MainThread]: On master: COMMIT
+[0m15:57:30.930356 [debug] [MainThread]: Using postgres connection "master"
+[0m15:57:30.930563 [debug] [MainThread]: On master: COMMIT
+[0m15:57:30.931542 [debug] [MainThread]: SQL status: COMMIT in 0.001 seconds
+[0m15:57:30.931771 [debug] [MainThread]: On master: Close
+[0m15:57:30.935067 [debug] [Thread-1 (]: Began running node model.enpal_assessment_project.stg_activity
+[0m15:57:30.935710 [info ] [Thread-1 (]: 1 of 54 START sql view model public_pipedrive_analytics.stg_activity ........... [RUN]
+[0m15:57:30.936412 [debug] [Thread-1 (]: Acquiring new postgres connection 'model.enpal_assessment_project.stg_activity'
+[0m15:57:30.936740 [debug] [Thread-1 (]: Began compiling node model.enpal_assessment_project.stg_activity
+[0m15:57:30.941643 [debug] [Thread-1 (]: Writing injected SQL for node "model.enpal_assessment_project.stg_activity"
+[0m15:57:30.942720 [debug] [Thread-1 (]: Began executing node model.enpal_assessment_project.stg_activity
+[0m15:57:30.968620 [debug] [Thread-1 (]: Writing runtime sql for node "model.enpal_assessment_project.stg_activity"
+[0m15:57:30.969823 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.stg_activity"
+[0m15:57:30.970209 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_activity: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.stg_activity"} */
+
+  create view "postgres"."public_pipedrive_analytics"."stg_activity__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    activity_id,
+    type             AS activity_type_key,
+    assigned_to_user AS user_id,
+    deal_id,
+    done,
+    due_to
+FROM "postgres"."public"."activity"
+  );
+[0m15:57:30.970510 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m15:57:30.993408 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.023 seconds
+[0m15:57:30.998545 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.stg_activity"
+[0m15:57:30.998883 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_activity: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.stg_activity"} */
+alter table "postgres"."public_pipedrive_analytics"."stg_activity__dbt_tmp" rename to "stg_activity"
+[0m15:57:31.000567 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m15:57:31.014032 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_activity: COMMIT
+[0m15:57:31.014423 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.stg_activity"
+[0m15:57:31.014727 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_activity: COMMIT
+[0m15:57:31.018593 [debug] [Thread-1 (]: SQL status: COMMIT in 0.003 seconds
+[0m15:57:31.023728 [debug] [Thread-1 (]: Applying DROP to: "postgres"."public_pipedrive_analytics"."stg_activity__dbt_backup"
+[0m15:57:31.027049 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.stg_activity"
+[0m15:57:31.027332 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_activity: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.stg_activity"} */
+drop view if exists "postgres"."public_pipedrive_analytics"."stg_activity__dbt_backup" cascade
+[0m15:57:31.028524 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.001 seconds
+[0m15:57:31.030800 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_activity: Close
+[0m15:57:31.032338 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '67f647f8-7ac8-4329-a6d6-524d1b6fb984', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EAD39DAEA0>]}
+[0m15:57:31.033198 [info ] [Thread-1 (]: 1 of 54 OK created sql view model public_pipedrive_analytics.stg_activity ...... [[32mCREATE VIEW[0m in 0.10s]
+[0m15:57:31.034082 [debug] [Thread-1 (]: Finished running node model.enpal_assessment_project.stg_activity
+[0m15:57:31.034389 [debug] [Thread-1 (]: Began running node model.enpal_assessment_project.stg_activity_types
+[0m15:57:31.034717 [info ] [Thread-1 (]: 2 of 54 START sql view model public_pipedrive_analytics.stg_activity_types ..... [RUN]
+[0m15:57:31.035689 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.enpal_assessment_project.stg_activity, now model.enpal_assessment_project.stg_activity_types)
+[0m15:57:31.036141 [debug] [Thread-1 (]: Began compiling node model.enpal_assessment_project.stg_activity_types
+[0m15:57:31.038207 [debug] [Thread-1 (]: Writing injected SQL for node "model.enpal_assessment_project.stg_activity_types"
+[0m15:57:31.038926 [debug] [Thread-1 (]: Began executing node model.enpal_assessment_project.stg_activity_types
+[0m15:57:31.040825 [debug] [Thread-1 (]: Writing runtime sql for node "model.enpal_assessment_project.stg_activity_types"
+[0m15:57:31.041785 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.stg_activity_types"
+[0m15:57:31.042135 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_activity_types: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.stg_activity_types"} */
+
+  create view "postgres"."public_pipedrive_analytics"."stg_activity_types__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    id      AS activity_type_id,
+    name    AS activity_type_name,
+    active  AS activity_active,
+    type    AS activity_type_key
+FROM "postgres"."public"."activity_types"
+  );
+[0m15:57:31.042471 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:31.074507 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.032 seconds
+[0m15:57:31.077374 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.stg_activity_types"
+[0m15:57:31.078574 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_activity_types: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.stg_activity_types"} */
+alter table "postgres"."public_pipedrive_analytics"."stg_activity_types__dbt_tmp" rename to "stg_activity_types"
+[0m15:57:31.079672 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m15:57:31.081085 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_activity_types: COMMIT
+[0m15:57:31.081423 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.stg_activity_types"
+[0m15:57:31.081665 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_activity_types: COMMIT
+[0m15:57:31.085982 [debug] [Thread-1 (]: SQL status: COMMIT in 0.004 seconds
+[0m15:57:31.087425 [debug] [Thread-1 (]: Applying DROP to: "postgres"."public_pipedrive_analytics"."stg_activity_types__dbt_backup"
+[0m15:57:31.088020 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.stg_activity_types"
+[0m15:57:31.088317 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_activity_types: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.stg_activity_types"} */
+drop view if exists "postgres"."public_pipedrive_analytics"."stg_activity_types__dbt_backup" cascade
+[0m15:57:31.089473 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.001 seconds
+[0m15:57:31.090619 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_activity_types: Close
+[0m15:57:31.091231 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '67f647f8-7ac8-4329-a6d6-524d1b6fb984', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EAD37D25D0>]}
+[0m15:57:31.091845 [info ] [Thread-1 (]: 2 of 54 OK created sql view model public_pipedrive_analytics.stg_activity_types  [[32mCREATE VIEW[0m in 0.06s]
+[0m15:57:31.093573 [debug] [Thread-1 (]: Finished running node model.enpal_assessment_project.stg_activity_types
+[0m15:57:31.093930 [debug] [Thread-1 (]: Began running node model.enpal_assessment_project.stg_deal_changes
+[0m15:57:31.094432 [info ] [Thread-1 (]: 3 of 54 START sql view model public_pipedrive_analytics.stg_deal_changes ....... [RUN]
+[0m15:57:31.095078 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.enpal_assessment_project.stg_activity_types, now model.enpal_assessment_project.stg_deal_changes)
+[0m15:57:31.095417 [debug] [Thread-1 (]: Began compiling node model.enpal_assessment_project.stg_deal_changes
+[0m15:57:31.097505 [debug] [Thread-1 (]: Writing injected SQL for node "model.enpal_assessment_project.stg_deal_changes"
+[0m15:57:31.098555 [debug] [Thread-1 (]: Began executing node model.enpal_assessment_project.stg_deal_changes
+[0m15:57:31.102050 [debug] [Thread-1 (]: Writing runtime sql for node "model.enpal_assessment_project.stg_deal_changes"
+[0m15:57:31.103267 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.stg_deal_changes"
+[0m15:57:31.103817 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_deal_changes: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.stg_deal_changes"} */
+
+  create view "postgres"."public_pipedrive_analytics"."stg_deal_changes__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    deal_id,
+    change_time,
+    changed_field_key,
+    new_value
+FROM "postgres"."public"."deal_changes"
+  );
+[0m15:57:31.104246 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:31.118756 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.014 seconds
+[0m15:57:31.121906 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.stg_deal_changes"
+[0m15:57:31.122237 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_deal_changes: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.stg_deal_changes"} */
+alter table "postgres"."public_pipedrive_analytics"."stg_deal_changes__dbt_tmp" rename to "stg_deal_changes"
+[0m15:57:31.123336 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m15:57:31.126176 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_deal_changes: COMMIT
+[0m15:57:31.126546 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.stg_deal_changes"
+[0m15:57:31.126846 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_deal_changes: COMMIT
+[0m15:57:31.130486 [debug] [Thread-1 (]: SQL status: COMMIT in 0.003 seconds
+[0m15:57:31.131849 [debug] [Thread-1 (]: Applying DROP to: "postgres"."public_pipedrive_analytics"."stg_deal_changes__dbt_backup"
+[0m15:57:31.132448 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.stg_deal_changes"
+[0m15:57:31.133303 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_deal_changes: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.stg_deal_changes"} */
+drop view if exists "postgres"."public_pipedrive_analytics"."stg_deal_changes__dbt_backup" cascade
+[0m15:57:31.135190 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.001 seconds
+[0m15:57:31.137165 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_deal_changes: Close
+[0m15:57:31.137716 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '67f647f8-7ac8-4329-a6d6-524d1b6fb984', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EAD3BF5BD0>]}
+[0m15:57:31.138393 [info ] [Thread-1 (]: 3 of 54 OK created sql view model public_pipedrive_analytics.stg_deal_changes .. [[32mCREATE VIEW[0m in 0.04s]
+[0m15:57:31.139767 [debug] [Thread-1 (]: Finished running node model.enpal_assessment_project.stg_deal_changes
+[0m15:57:31.140350 [debug] [Thread-1 (]: Began running node model.enpal_assessment_project.stg_stages
+[0m15:57:31.141221 [info ] [Thread-1 (]: 4 of 54 START sql view model public_pipedrive_analytics.stg_stages ............. [RUN]
+[0m15:57:31.142025 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.enpal_assessment_project.stg_deal_changes, now model.enpal_assessment_project.stg_stages)
+[0m15:57:31.142686 [debug] [Thread-1 (]: Began compiling node model.enpal_assessment_project.stg_stages
+[0m15:57:31.144386 [debug] [Thread-1 (]: Writing injected SQL for node "model.enpal_assessment_project.stg_stages"
+[0m15:57:31.145269 [debug] [Thread-1 (]: Began executing node model.enpal_assessment_project.stg_stages
+[0m15:57:31.149411 [debug] [Thread-1 (]: Writing runtime sql for node "model.enpal_assessment_project.stg_stages"
+[0m15:57:31.150193 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.stg_stages"
+[0m15:57:31.150931 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_stages: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.stg_stages"} */
+
+  create view "postgres"."public_pipedrive_analytics"."stg_stages__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    stage_id,
+    stage_name
+FROM "postgres"."public"."stages"
+  );
+[0m15:57:31.151267 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:31.167624 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.016 seconds
+[0m15:57:31.170890 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.stg_stages"
+[0m15:57:31.171363 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_stages: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.stg_stages"} */
+alter table "postgres"."public_pipedrive_analytics"."stg_stages__dbt_tmp" rename to "stg_stages"
+[0m15:57:31.172539 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m15:57:31.174021 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_stages: COMMIT
+[0m15:57:31.174293 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.stg_stages"
+[0m15:57:31.174545 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_stages: COMMIT
+[0m15:57:31.177590 [debug] [Thread-1 (]: SQL status: COMMIT in 0.003 seconds
+[0m15:57:31.179128 [debug] [Thread-1 (]: Applying DROP to: "postgres"."public_pipedrive_analytics"."stg_stages__dbt_backup"
+[0m15:57:31.179663 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.stg_stages"
+[0m15:57:31.179913 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_stages: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.stg_stages"} */
+drop view if exists "postgres"."public_pipedrive_analytics"."stg_stages__dbt_backup" cascade
+[0m15:57:31.180845 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.001 seconds
+[0m15:57:31.181830 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_stages: Close
+[0m15:57:31.182338 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '67f647f8-7ac8-4329-a6d6-524d1b6fb984', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EAD3BED590>]}
+[0m15:57:31.183086 [info ] [Thread-1 (]: 4 of 54 OK created sql view model public_pipedrive_analytics.stg_stages ........ [[32mCREATE VIEW[0m in 0.04s]
+[0m15:57:31.183983 [debug] [Thread-1 (]: Finished running node model.enpal_assessment_project.stg_stages
+[0m15:57:31.184425 [debug] [Thread-1 (]: Began running node model.enpal_assessment_project.stg_users
+[0m15:57:31.184922 [info ] [Thread-1 (]: 5 of 54 START sql view model public_pipedrive_analytics.stg_users .............. [RUN]
+[0m15:57:31.186402 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.enpal_assessment_project.stg_stages, now model.enpal_assessment_project.stg_users)
+[0m15:57:31.186904 [debug] [Thread-1 (]: Began compiling node model.enpal_assessment_project.stg_users
+[0m15:57:31.188553 [debug] [Thread-1 (]: Writing injected SQL for node "model.enpal_assessment_project.stg_users"
+[0m15:57:31.189541 [debug] [Thread-1 (]: Began executing node model.enpal_assessment_project.stg_users
+[0m15:57:31.191817 [debug] [Thread-1 (]: Writing runtime sql for node "model.enpal_assessment_project.stg_users"
+[0m15:57:31.192696 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.stg_users"
+[0m15:57:31.193048 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_users: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.stg_users"} */
+
+  create view "postgres"."public_pipedrive_analytics"."stg_users__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    id       AS user_id,
+    name     AS user_name,
+    email    AS user_email,
+    modified AS user_modified_datetime
+FROM "postgres"."public"."users"
+  );
+[0m15:57:31.193325 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:31.214032 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.021 seconds
+[0m15:57:31.216911 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.stg_users"
+[0m15:57:31.217246 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_users: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.stg_users"} */
+alter table "postgres"."public_pipedrive_analytics"."stg_users__dbt_tmp" rename to "stg_users"
+[0m15:57:31.219570 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.002 seconds
+[0m15:57:31.220945 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_users: COMMIT
+[0m15:57:31.221283 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.stg_users"
+[0m15:57:31.221553 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_users: COMMIT
+[0m15:57:31.224497 [debug] [Thread-1 (]: SQL status: COMMIT in 0.003 seconds
+[0m15:57:31.225871 [debug] [Thread-1 (]: Applying DROP to: "postgres"."public_pipedrive_analytics"."stg_users__dbt_backup"
+[0m15:57:31.226492 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.stg_users"
+[0m15:57:31.226767 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_users: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.stg_users"} */
+drop view if exists "postgres"."public_pipedrive_analytics"."stg_users__dbt_backup" cascade
+[0m15:57:31.227954 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.001 seconds
+[0m15:57:31.228898 [debug] [Thread-1 (]: On model.enpal_assessment_project.stg_users: Close
+[0m15:57:31.229467 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '67f647f8-7ac8-4329-a6d6-524d1b6fb984', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EAD3AEC8D0>]}
+[0m15:57:31.229963 [info ] [Thread-1 (]: 5 of 54 OK created sql view model public_pipedrive_analytics.stg_users ......... [[32mCREATE VIEW[0m in 0.04s]
+[0m15:57:31.230581 [debug] [Thread-1 (]: Finished running node model.enpal_assessment_project.stg_users
+[0m15:57:31.230930 [debug] [Thread-1 (]: Began running node seed.enpal_assessment_project.seed_map_activity_stage
+[0m15:57:31.231506 [info ] [Thread-1 (]: 6 of 54 START seed file public_pipedrive_analytics.seed_map_activity_stage ..... [RUN]
+[0m15:57:31.231944 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.enpal_assessment_project.stg_users, now seed.enpal_assessment_project.seed_map_activity_stage)
+[0m15:57:31.232219 [debug] [Thread-1 (]: Began compiling node seed.enpal_assessment_project.seed_map_activity_stage
+[0m15:57:31.232617 [debug] [Thread-1 (]: Began executing node seed.enpal_assessment_project.seed_map_activity_stage
+[0m15:57:31.255009 [debug] [Thread-1 (]: Using postgres connection "seed.enpal_assessment_project.seed_map_activity_stage"
+[0m15:57:31.255387 [debug] [Thread-1 (]: On seed.enpal_assessment_project.seed_map_activity_stage: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "seed.enpal_assessment_project.seed_map_activity_stage"} */
+truncate table "postgres"."public_pipedrive_analytics"."seed_map_activity_stage"
+[0m15:57:31.255650 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:31.279724 [debug] [Thread-1 (]: SQL status: TRUNCATE TABLE in 0.024 seconds
+[0m15:57:31.294470 [debug] [Thread-1 (]: Using postgres connection "seed.enpal_assessment_project.seed_map_activity_stage"
+[0m15:57:31.294901 [debug] [Thread-1 (]: On seed.enpal_assessment_project.seed_map_activity_stage: 
+          insert into "postgres"."public_pipedrive_analytics"."seed_map_activity_stage" ("activity_type_key", "kpi_name", "funnel_step") values
+          (%s,%s,%s),(%s,%s,%s)
+      ...
+[0m15:57:31.296960 [debug] [Thread-1 (]: SQL status: INSERT 0 2 in 0.002 seconds
+[0m15:57:31.303658 [debug] [Thread-1 (]: Writing runtime SQL for node "seed.enpal_assessment_project.seed_map_activity_stage"
+[0m15:57:31.305911 [debug] [Thread-1 (]: On seed.enpal_assessment_project.seed_map_activity_stage: COMMIT
+[0m15:57:31.306215 [debug] [Thread-1 (]: Using postgres connection "seed.enpal_assessment_project.seed_map_activity_stage"
+[0m15:57:31.306494 [debug] [Thread-1 (]: On seed.enpal_assessment_project.seed_map_activity_stage: COMMIT
+[0m15:57:31.310787 [debug] [Thread-1 (]: SQL status: COMMIT in 0.004 seconds
+[0m15:57:31.311673 [debug] [Thread-1 (]: On seed.enpal_assessment_project.seed_map_activity_stage: Close
+[0m15:57:31.312253 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '67f647f8-7ac8-4329-a6d6-524d1b6fb984', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EAD3BD0360>]}
+[0m15:57:31.312750 [info ] [Thread-1 (]: 6 of 54 OK loaded seed file public_pipedrive_analytics.seed_map_activity_stage . [[32mINSERT 2[0m in 0.08s]
+[0m15:57:31.313618 [debug] [Thread-1 (]: Finished running node seed.enpal_assessment_project.seed_map_activity_stage
+[0m15:57:31.314025 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_stg_activity_activity_id.a68836e3e5
+[0m15:57:31.314482 [info ] [Thread-1 (]: 7 of 54 START test not_null_stg_activity_activity_id ........................... [RUN]
+[0m15:57:31.315721 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly seed.enpal_assessment_project.seed_map_activity_stage, now test.enpal_assessment_project.not_null_stg_activity_activity_id.a68836e3e5)
+[0m15:57:31.316186 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_stg_activity_activity_id.a68836e3e5
+[0m15:57:31.328662 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_stg_activity_activity_id.a68836e3e5"
+[0m15:57:31.329913 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_stg_activity_activity_id.a68836e3e5
+[0m15:57:31.345766 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_stg_activity_activity_id.a68836e3e5"
+[0m15:57:31.346975 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_stg_activity_activity_id.a68836e3e5"
+[0m15:57:31.347320 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_activity_id.a68836e3e5: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_stg_activity_activity_id.a68836e3e5"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select activity_id
+from "postgres"."public_pipedrive_analytics"."stg_activity"
+where activity_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:31.347580 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:31.373049 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.025 seconds
+[0m15:57:31.376404 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_activity_id.a68836e3e5: ROLLBACK
+[0m15:57:31.377663 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_activity_id.a68836e3e5: Close
+[0m15:57:31.378414 [info ] [Thread-1 (]: 7 of 54 PASS not_null_stg_activity_activity_id ................................. [[32mPASS[0m in 0.06s]
+[0m15:57:31.379189 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_stg_activity_activity_id.a68836e3e5
+[0m15:57:31.379622 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_stg_activity_activity_type_key.8aa0df0793
+[0m15:57:31.380074 [info ] [Thread-1 (]: 8 of 54 START test not_null_stg_activity_activity_type_key ..................... [RUN]
+[0m15:57:31.380671 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_stg_activity_activity_id.a68836e3e5, now test.enpal_assessment_project.not_null_stg_activity_activity_type_key.8aa0df0793)
+[0m15:57:31.381186 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_stg_activity_activity_type_key.8aa0df0793
+[0m15:57:31.388159 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_stg_activity_activity_type_key.8aa0df0793"
+[0m15:57:31.390063 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_stg_activity_activity_type_key.8aa0df0793
+[0m15:57:31.391940 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_stg_activity_activity_type_key.8aa0df0793"
+[0m15:57:31.393034 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_stg_activity_activity_type_key.8aa0df0793"
+[0m15:57:31.393444 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_activity_type_key.8aa0df0793: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_stg_activity_activity_type_key.8aa0df0793"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select activity_type_key
+from "postgres"."public_pipedrive_analytics"."stg_activity"
+where activity_type_key is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:31.393751 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:31.421680 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.028 seconds
+[0m15:57:31.423230 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_activity_type_key.8aa0df0793: ROLLBACK
+[0m15:57:31.424445 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_activity_type_key.8aa0df0793: Close
+[0m15:57:31.425434 [info ] [Thread-1 (]: 8 of 54 PASS not_null_stg_activity_activity_type_key ........................... [[32mPASS[0m in 0.04s]
+[0m15:57:31.426121 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_stg_activity_activity_type_key.8aa0df0793
+[0m15:57:31.426431 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_stg_activity_deal_id.f78c16f252
+[0m15:57:31.426722 [info ] [Thread-1 (]: 9 of 54 START test not_null_stg_activity_deal_id ............................... [RUN]
+[0m15:57:31.427563 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_stg_activity_activity_type_key.8aa0df0793, now test.enpal_assessment_project.not_null_stg_activity_deal_id.f78c16f252)
+[0m15:57:31.427993 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_stg_activity_deal_id.f78c16f252
+[0m15:57:31.432640 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_stg_activity_deal_id.f78c16f252"
+[0m15:57:31.433538 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_stg_activity_deal_id.f78c16f252
+[0m15:57:31.434926 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_stg_activity_deal_id.f78c16f252"
+[0m15:57:31.436407 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_stg_activity_deal_id.f78c16f252"
+[0m15:57:31.436687 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_deal_id.f78c16f252: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_stg_activity_deal_id.f78c16f252"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select deal_id
+from "postgres"."public_pipedrive_analytics"."stg_activity"
+where deal_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:31.436976 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:31.467542 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.030 seconds
+[0m15:57:31.470177 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_deal_id.f78c16f252: ROLLBACK
+[0m15:57:31.471524 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_deal_id.f78c16f252: Close
+[0m15:57:31.472278 [info ] [Thread-1 (]: 9 of 54 PASS not_null_stg_activity_deal_id ..................................... [[32mPASS[0m in 0.04s]
+[0m15:57:31.473612 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_stg_activity_deal_id.f78c16f252
+[0m15:57:31.474327 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_stg_activity_done.b11b4fabd1
+[0m15:57:31.474619 [info ] [Thread-1 (]: 10 of 54 START test not_null_stg_activity_done ................................. [RUN]
+[0m15:57:31.475604 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_stg_activity_deal_id.f78c16f252, now test.enpal_assessment_project.not_null_stg_activity_done.b11b4fabd1)
+[0m15:57:31.476264 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_stg_activity_done.b11b4fabd1
+[0m15:57:31.485111 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_stg_activity_done.b11b4fabd1"
+[0m15:57:31.486637 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_stg_activity_done.b11b4fabd1
+[0m15:57:31.488706 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_stg_activity_done.b11b4fabd1"
+[0m15:57:31.489877 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_stg_activity_done.b11b4fabd1"
+[0m15:57:31.490258 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_done.b11b4fabd1: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_stg_activity_done.b11b4fabd1"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select done
+from "postgres"."public_pipedrive_analytics"."stg_activity"
+where done is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:31.490532 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:31.513164 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.023 seconds
+[0m15:57:31.514352 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_done.b11b4fabd1: ROLLBACK
+[0m15:57:31.515153 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_done.b11b4fabd1: Close
+[0m15:57:31.515785 [info ] [Thread-1 (]: 10 of 54 PASS not_null_stg_activity_done ....................................... [[32mPASS[0m in 0.04s]
+[0m15:57:31.516504 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_stg_activity_done.b11b4fabd1
+[0m15:57:31.516801 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_stg_activity_user_id.50d7599272
+[0m15:57:31.517103 [info ] [Thread-1 (]: 11 of 54 START test not_null_stg_activity_user_id .............................. [RUN]
+[0m15:57:31.517912 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_stg_activity_done.b11b4fabd1, now test.enpal_assessment_project.not_null_stg_activity_user_id.50d7599272)
+[0m15:57:31.518191 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_stg_activity_user_id.50d7599272
+[0m15:57:31.523565 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_stg_activity_user_id.50d7599272"
+[0m15:57:31.524674 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_stg_activity_user_id.50d7599272
+[0m15:57:31.526066 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_stg_activity_user_id.50d7599272"
+[0m15:57:31.527300 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_stg_activity_user_id.50d7599272"
+[0m15:57:31.527824 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_user_id.50d7599272: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_stg_activity_user_id.50d7599272"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select user_id
+from "postgres"."public_pipedrive_analytics"."stg_activity"
+where user_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:31.528283 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:31.546198 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.018 seconds
+[0m15:57:31.547593 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_user_id.50d7599272: ROLLBACK
+[0m15:57:31.548544 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_user_id.50d7599272: Close
+[0m15:57:31.549291 [info ] [Thread-1 (]: 11 of 54 PASS not_null_stg_activity_user_id .................................... [[32mPASS[0m in 0.03s]
+[0m15:57:31.549974 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_stg_activity_user_id.50d7599272
+[0m15:57:31.550418 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.test_unique_activity_id
+[0m15:57:31.551116 [info ] [Thread-1 (]: 12 of 54 START test test_unique_activity_id .................................... [RUN]
+[0m15:57:31.552299 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_stg_activity_user_id.50d7599272, now test.enpal_assessment_project.test_unique_activity_id)
+[0m15:57:31.552827 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.test_unique_activity_id
+[0m15:57:31.554903 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.test_unique_activity_id"
+[0m15:57:31.555875 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.test_unique_activity_id
+[0m15:57:31.557317 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.test_unique_activity_id"
+[0m15:57:31.558527 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.test_unique_activity_id"
+[0m15:57:31.559178 [debug] [Thread-1 (]: On test.enpal_assessment_project.test_unique_activity_id: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.test_unique_activity_id"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- Known issue : 11 duplicate activity_id values exist
+-- Test: confirmed each duplicate has distinct deal_id/user_id combinations
+-- No downstream impact to deals calculation
+
+
+
+SELECT
+    activity_id,
+    COUNT (*)                AS duplicate_id_count,
+    COUNT (DISTINCT deal_id) AS distinct_deal_count
+FROM "postgres"."public_pipedrive_analytics"."stg_activity"
+WHERE activity_id IS NOT NULL
+GROUP BY activity_id
+HAVING COUNT (*) > 1
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:31.559759 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:31.577949 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.018 seconds
+[0m15:57:31.579331 [debug] [Thread-1 (]: On test.enpal_assessment_project.test_unique_activity_id: ROLLBACK
+[0m15:57:31.580236 [debug] [Thread-1 (]: On test.enpal_assessment_project.test_unique_activity_id: Close
+[0m15:57:31.580846 [warn ] [Thread-1 (]: 12 of 54 WARN 11 test_unique_activity_id ....................................... [[33mWARN 11[0m in 0.03s]
+[0m15:57:31.581885 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.test_unique_activity_id
+[0m15:57:31.582294 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_stg_activity_types_activity_type_id.10b3776169
+[0m15:57:31.583126 [info ] [Thread-1 (]: 13 of 54 START test not_null_stg_activity_types_activity_type_id ............... [RUN]
+[0m15:57:31.583748 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.test_unique_activity_id, now test.enpal_assessment_project.not_null_stg_activity_types_activity_type_id.10b3776169)
+[0m15:57:31.584068 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_stg_activity_types_activity_type_id.10b3776169
+[0m15:57:31.591625 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_stg_activity_types_activity_type_id.10b3776169"
+[0m15:57:31.592654 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_stg_activity_types_activity_type_id.10b3776169
+[0m15:57:31.594255 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_stg_activity_types_activity_type_id.10b3776169"
+[0m15:57:31.595282 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_stg_activity_types_activity_type_id.10b3776169"
+[0m15:57:31.595896 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_types_activity_type_id.10b3776169: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_stg_activity_types_activity_type_id.10b3776169"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select activity_type_id
+from "postgres"."public_pipedrive_analytics"."stg_activity_types"
+where activity_type_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:31.596356 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:31.611460 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.015 seconds
+[0m15:57:31.612944 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_types_activity_type_id.10b3776169: ROLLBACK
+[0m15:57:31.614355 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_types_activity_type_id.10b3776169: Close
+[0m15:57:31.615103 [info ] [Thread-1 (]: 13 of 54 PASS not_null_stg_activity_types_activity_type_id ..................... [[32mPASS[0m in 0.03s]
+[0m15:57:31.616241 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_stg_activity_types_activity_type_id.10b3776169
+[0m15:57:31.616778 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_stg_activity_types_activity_type_key.5b73d23252
+[0m15:57:31.617279 [info ] [Thread-1 (]: 14 of 54 START test not_null_stg_activity_types_activity_type_key .............. [RUN]
+[0m15:57:31.617929 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_stg_activity_types_activity_type_id.10b3776169, now test.enpal_assessment_project.not_null_stg_activity_types_activity_type_key.5b73d23252)
+[0m15:57:31.618288 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_stg_activity_types_activity_type_key.5b73d23252
+[0m15:57:31.624291 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_stg_activity_types_activity_type_key.5b73d23252"
+[0m15:57:31.625304 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_stg_activity_types_activity_type_key.5b73d23252
+[0m15:57:31.626617 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_stg_activity_types_activity_type_key.5b73d23252"
+[0m15:57:31.627439 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_stg_activity_types_activity_type_key.5b73d23252"
+[0m15:57:31.627728 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_types_activity_type_key.5b73d23252: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_stg_activity_types_activity_type_key.5b73d23252"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select activity_type_key
+from "postgres"."public_pipedrive_analytics"."stg_activity_types"
+where activity_type_key is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:31.627985 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:31.657911 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.030 seconds
+[0m15:57:31.659340 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_types_activity_type_key.5b73d23252: ROLLBACK
+[0m15:57:31.660478 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_types_activity_type_key.5b73d23252: Close
+[0m15:57:31.661439 [info ] [Thread-1 (]: 14 of 54 PASS not_null_stg_activity_types_activity_type_key .................... [[32mPASS[0m in 0.04s]
+[0m15:57:31.662149 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_stg_activity_types_activity_type_key.5b73d23252
+[0m15:57:31.662518 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_stg_activity_types_activity_type_name.1c8fca70c5
+[0m15:57:31.663072 [info ] [Thread-1 (]: 15 of 54 START test not_null_stg_activity_types_activity_type_name ............. [RUN]
+[0m15:57:31.663580 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_stg_activity_types_activity_type_key.5b73d23252, now test.enpal_assessment_project.not_null_stg_activity_types_activity_type_name.1c8fca70c5)
+[0m15:57:31.663889 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_stg_activity_types_activity_type_name.1c8fca70c5
+[0m15:57:31.670795 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_stg_activity_types_activity_type_name.1c8fca70c5"
+[0m15:57:31.671848 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_stg_activity_types_activity_type_name.1c8fca70c5
+[0m15:57:31.673129 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_stg_activity_types_activity_type_name.1c8fca70c5"
+[0m15:57:31.674214 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_stg_activity_types_activity_type_name.1c8fca70c5"
+[0m15:57:31.674578 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_types_activity_type_name.1c8fca70c5: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_stg_activity_types_activity_type_name.1c8fca70c5"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select activity_type_name
+from "postgres"."public_pipedrive_analytics"."stg_activity_types"
+where activity_type_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:31.674870 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:31.689501 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.014 seconds
+[0m15:57:31.691088 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_types_activity_type_name.1c8fca70c5: ROLLBACK
+[0m15:57:31.692057 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_activity_types_activity_type_name.1c8fca70c5: Close
+[0m15:57:31.692827 [info ] [Thread-1 (]: 15 of 54 PASS not_null_stg_activity_types_activity_type_name ................... [[32mPASS[0m in 0.03s]
+[0m15:57:31.693494 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_stg_activity_types_activity_type_name.1c8fca70c5
+[0m15:57:31.693833 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.unique_stg_activity_types_activity_type_id.065efcc0bd
+[0m15:57:31.694208 [info ] [Thread-1 (]: 16 of 54 START test unique_stg_activity_types_activity_type_id ................. [RUN]
+[0m15:57:31.694738 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_stg_activity_types_activity_type_name.1c8fca70c5, now test.enpal_assessment_project.unique_stg_activity_types_activity_type_id.065efcc0bd)
+[0m15:57:31.695071 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.unique_stg_activity_types_activity_type_id.065efcc0bd
+[0m15:57:31.702843 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.unique_stg_activity_types_activity_type_id.065efcc0bd"
+[0m15:57:31.703812 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.unique_stg_activity_types_activity_type_id.065efcc0bd
+[0m15:57:31.705096 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.unique_stg_activity_types_activity_type_id.065efcc0bd"
+[0m15:57:31.705905 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.unique_stg_activity_types_activity_type_id.065efcc0bd"
+[0m15:57:31.706215 [debug] [Thread-1 (]: On test.enpal_assessment_project.unique_stg_activity_types_activity_type_id.065efcc0bd: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.unique_stg_activity_types_activity_type_id.065efcc0bd"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    activity_type_id as unique_field,
+    count(*) as n_records
+
+from "postgres"."public_pipedrive_analytics"."stg_activity_types"
+where activity_type_id is not null
+group by activity_type_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:31.706496 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:31.737249 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.031 seconds
+[0m15:57:31.739104 [debug] [Thread-1 (]: On test.enpal_assessment_project.unique_stg_activity_types_activity_type_id.065efcc0bd: ROLLBACK
+[0m15:57:31.740381 [debug] [Thread-1 (]: On test.enpal_assessment_project.unique_stg_activity_types_activity_type_id.065efcc0bd: Close
+[0m15:57:31.741118 [info ] [Thread-1 (]: 16 of 54 PASS unique_stg_activity_types_activity_type_id ....................... [[32mPASS[0m in 0.05s]
+[0m15:57:31.741821 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.unique_stg_activity_types_activity_type_id.065efcc0bd
+[0m15:57:31.742208 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_stg_deal_changes_change_time.d739b89f9d
+[0m15:57:31.742543 [info ] [Thread-1 (]: 17 of 54 START test not_null_stg_deal_changes_change_time ...................... [RUN]
+[0m15:57:31.743158 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.unique_stg_activity_types_activity_type_id.065efcc0bd, now test.enpal_assessment_project.not_null_stg_deal_changes_change_time.d739b89f9d)
+[0m15:57:31.743463 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_stg_deal_changes_change_time.d739b89f9d
+[0m15:57:31.748958 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_stg_deal_changes_change_time.d739b89f9d"
+[0m15:57:31.751157 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_stg_deal_changes_change_time.d739b89f9d
+[0m15:57:31.753671 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_stg_deal_changes_change_time.d739b89f9d"
+[0m15:57:31.754441 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_stg_deal_changes_change_time.d739b89f9d"
+[0m15:57:31.754741 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_deal_changes_change_time.d739b89f9d: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_stg_deal_changes_change_time.d739b89f9d"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select change_time
+from "postgres"."public_pipedrive_analytics"."stg_deal_changes"
+where change_time is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:31.754981 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:31.784749 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.029 seconds
+[0m15:57:31.787548 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_deal_changes_change_time.d739b89f9d: ROLLBACK
+[0m15:57:31.788600 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_deal_changes_change_time.d739b89f9d: Close
+[0m15:57:31.789725 [info ] [Thread-1 (]: 17 of 54 PASS not_null_stg_deal_changes_change_time ............................ [[32mPASS[0m in 0.05s]
+[0m15:57:31.790586 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_stg_deal_changes_change_time.d739b89f9d
+[0m15:57:31.790920 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_stg_deal_changes_changed_field_key.bd8a8a5b1f
+[0m15:57:31.791356 [info ] [Thread-1 (]: 18 of 54 START test not_null_stg_deal_changes_changed_field_key ................ [RUN]
+[0m15:57:31.792137 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_stg_deal_changes_change_time.d739b89f9d, now test.enpal_assessment_project.not_null_stg_deal_changes_changed_field_key.bd8a8a5b1f)
+[0m15:57:31.792465 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_stg_deal_changes_changed_field_key.bd8a8a5b1f
+[0m15:57:31.797533 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_stg_deal_changes_changed_field_key.bd8a8a5b1f"
+[0m15:57:31.798384 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_stg_deal_changes_changed_field_key.bd8a8a5b1f
+[0m15:57:31.799867 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_stg_deal_changes_changed_field_key.bd8a8a5b1f"
+[0m15:57:31.801212 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_stg_deal_changes_changed_field_key.bd8a8a5b1f"
+[0m15:57:31.801575 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_deal_changes_changed_field_key.bd8a8a5b1f: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_stg_deal_changes_changed_field_key.bd8a8a5b1f"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select changed_field_key
+from "postgres"."public_pipedrive_analytics"."stg_deal_changes"
+where changed_field_key is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:31.801953 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:31.817092 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.015 seconds
+[0m15:57:31.819916 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_deal_changes_changed_field_key.bd8a8a5b1f: ROLLBACK
+[0m15:57:31.820974 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_deal_changes_changed_field_key.bd8a8a5b1f: Close
+[0m15:57:31.822115 [info ] [Thread-1 (]: 18 of 54 PASS not_null_stg_deal_changes_changed_field_key ...................... [[32mPASS[0m in 0.03s]
+[0m15:57:31.823024 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_stg_deal_changes_changed_field_key.bd8a8a5b1f
+[0m15:57:31.823423 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_stg_deal_changes_deal_id.32d7e9b75e
+[0m15:57:31.823921 [info ] [Thread-1 (]: 19 of 54 START test not_null_stg_deal_changes_deal_id .......................... [RUN]
+[0m15:57:31.824559 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_stg_deal_changes_changed_field_key.bd8a8a5b1f, now test.enpal_assessment_project.not_null_stg_deal_changes_deal_id.32d7e9b75e)
+[0m15:57:31.824890 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_stg_deal_changes_deal_id.32d7e9b75e
+[0m15:57:31.830618 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_stg_deal_changes_deal_id.32d7e9b75e"
+[0m15:57:31.831791 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_stg_deal_changes_deal_id.32d7e9b75e
+[0m15:57:31.835200 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_stg_deal_changes_deal_id.32d7e9b75e"
+[0m15:57:31.837246 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_stg_deal_changes_deal_id.32d7e9b75e"
+[0m15:57:31.837617 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_deal_changes_deal_id.32d7e9b75e: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_stg_deal_changes_deal_id.32d7e9b75e"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select deal_id
+from "postgres"."public_pipedrive_analytics"."stg_deal_changes"
+where deal_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:31.837915 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:31.863869 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.026 seconds
+[0m15:57:31.865253 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_deal_changes_deal_id.32d7e9b75e: ROLLBACK
+[0m15:57:31.866867 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_deal_changes_deal_id.32d7e9b75e: Close
+[0m15:57:31.868373 [info ] [Thread-1 (]: 19 of 54 PASS not_null_stg_deal_changes_deal_id ................................ [[32mPASS[0m in 0.04s]
+[0m15:57:31.870207 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_stg_deal_changes_deal_id.32d7e9b75e
+[0m15:57:31.870597 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_stg_stages_stage_id.6a7c0c8378
+[0m15:57:31.871071 [info ] [Thread-1 (]: 20 of 54 START test not_null_stg_stages_stage_id ............................... [RUN]
+[0m15:57:31.871653 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_stg_deal_changes_deal_id.32d7e9b75e, now test.enpal_assessment_project.not_null_stg_stages_stage_id.6a7c0c8378)
+[0m15:57:31.871957 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_stg_stages_stage_id.6a7c0c8378
+[0m15:57:31.876788 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_stg_stages_stage_id.6a7c0c8378"
+[0m15:57:31.877687 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_stg_stages_stage_id.6a7c0c8378
+[0m15:57:31.878936 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_stg_stages_stage_id.6a7c0c8378"
+[0m15:57:31.879610 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_stg_stages_stage_id.6a7c0c8378"
+[0m15:57:31.879879 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_stages_stage_id.6a7c0c8378: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_stg_stages_stage_id.6a7c0c8378"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select stage_id
+from "postgres"."public_pipedrive_analytics"."stg_stages"
+where stage_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:31.880120 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:31.895891 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.016 seconds
+[0m15:57:31.897355 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_stages_stage_id.6a7c0c8378: ROLLBACK
+[0m15:57:31.898312 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_stages_stage_id.6a7c0c8378: Close
+[0m15:57:31.899418 [info ] [Thread-1 (]: 20 of 54 PASS not_null_stg_stages_stage_id ..................................... [[32mPASS[0m in 0.03s]
+[0m15:57:31.900230 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_stg_stages_stage_id.6a7c0c8378
+[0m15:57:31.901274 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_stg_stages_stage_name.d8c326ee25
+[0m15:57:31.901821 [info ] [Thread-1 (]: 21 of 54 START test not_null_stg_stages_stage_name ............................. [RUN]
+[0m15:57:31.902822 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_stg_stages_stage_id.6a7c0c8378, now test.enpal_assessment_project.not_null_stg_stages_stage_name.d8c326ee25)
+[0m15:57:31.903226 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_stg_stages_stage_name.d8c326ee25
+[0m15:57:31.909057 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_stg_stages_stage_name.d8c326ee25"
+[0m15:57:31.910273 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_stg_stages_stage_name.d8c326ee25
+[0m15:57:31.911957 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_stg_stages_stage_name.d8c326ee25"
+[0m15:57:31.912866 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_stg_stages_stage_name.d8c326ee25"
+[0m15:57:31.913212 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_stages_stage_name.d8c326ee25: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_stg_stages_stage_name.d8c326ee25"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select stage_name
+from "postgres"."public_pipedrive_analytics"."stg_stages"
+where stage_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:31.913606 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:31.941013 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.027 seconds
+[0m15:57:31.942469 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_stages_stage_name.d8c326ee25: ROLLBACK
+[0m15:57:31.943540 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_stages_stage_name.d8c326ee25: Close
+[0m15:57:31.944260 [info ] [Thread-1 (]: 21 of 54 PASS not_null_stg_stages_stage_name ................................... [[32mPASS[0m in 0.04s]
+[0m15:57:31.945369 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_stg_stages_stage_name.d8c326ee25
+[0m15:57:31.945819 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.test_valid_stage_id
+[0m15:57:31.946276 [info ] [Thread-1 (]: 22 of 54 START test test_valid_stage_id ........................................ [RUN]
+[0m15:57:31.946890 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_stg_stages_stage_name.d8c326ee25, now test.enpal_assessment_project.test_valid_stage_id)
+[0m15:57:31.947200 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.test_valid_stage_id
+[0m15:57:31.949057 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.test_valid_stage_id"
+[0m15:57:31.950170 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.test_valid_stage_id
+[0m15:57:31.952751 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.test_valid_stage_id"
+[0m15:57:31.953795 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.test_valid_stage_id"
+[0m15:57:31.954105 [debug] [Thread-1 (]: On test.enpal_assessment_project.test_valid_stage_id: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.test_valid_stage_id"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- Test: every stage_id in stg_deal_changes must exist in stg_stages
+
+SELECT
+    dc.*
+FROM "postgres"."public_pipedrive_analytics"."stg_deal_changes" dc
+LEFT JOIN "postgres"."public_pipedrive_analytics"."stg_stages" s
+    ON dc.new_value::INT = s.stage_id
+WHERE changed_field_key = 'stage_id'
+    AND s.stage_id IS NULL
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:31.954393 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:31.971706 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.017 seconds
+[0m15:57:31.973341 [debug] [Thread-1 (]: On test.enpal_assessment_project.test_valid_stage_id: ROLLBACK
+[0m15:57:31.974334 [debug] [Thread-1 (]: On test.enpal_assessment_project.test_valid_stage_id: Close
+[0m15:57:31.975107 [info ] [Thread-1 (]: 22 of 54 PASS test_valid_stage_id .............................................. [[32mPASS[0m in 0.03s]
+[0m15:57:31.975833 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.test_valid_stage_id
+[0m15:57:31.976203 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.unique_stg_stages_stage_id.7d330989f3
+[0m15:57:31.976729 [info ] [Thread-1 (]: 23 of 54 START test unique_stg_stages_stage_id ................................. [RUN]
+[0m15:57:31.977330 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.test_valid_stage_id, now test.enpal_assessment_project.unique_stg_stages_stage_id.7d330989f3)
+[0m15:57:31.977654 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.unique_stg_stages_stage_id.7d330989f3
+[0m15:57:31.985189 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.unique_stg_stages_stage_id.7d330989f3"
+[0m15:57:31.988335 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.unique_stg_stages_stage_id.7d330989f3
+[0m15:57:31.989974 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.unique_stg_stages_stage_id.7d330989f3"
+[0m15:57:31.991011 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.unique_stg_stages_stage_id.7d330989f3"
+[0m15:57:31.991351 [debug] [Thread-1 (]: On test.enpal_assessment_project.unique_stg_stages_stage_id.7d330989f3: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.unique_stg_stages_stage_id.7d330989f3"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    stage_id as unique_field,
+    count(*) as n_records
+
+from "postgres"."public_pipedrive_analytics"."stg_stages"
+where stage_id is not null
+group by stage_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:31.991669 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.006733 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.015 seconds
+[0m15:57:32.008323 [debug] [Thread-1 (]: On test.enpal_assessment_project.unique_stg_stages_stage_id.7d330989f3: ROLLBACK
+[0m15:57:32.009448 [debug] [Thread-1 (]: On test.enpal_assessment_project.unique_stg_stages_stage_id.7d330989f3: Close
+[0m15:57:32.010241 [info ] [Thread-1 (]: 23 of 54 PASS unique_stg_stages_stage_id ....................................... [[32mPASS[0m in 0.03s]
+[0m15:57:32.010975 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.unique_stg_stages_stage_id.7d330989f3
+[0m15:57:32.011339 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_stg_users_user_id.980dfc1b77
+[0m15:57:32.011739 [info ] [Thread-1 (]: 24 of 54 START test not_null_stg_users_user_id ................................. [RUN]
+[0m15:57:32.012373 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.unique_stg_stages_stage_id.7d330989f3, now test.enpal_assessment_project.not_null_stg_users_user_id.980dfc1b77)
+[0m15:57:32.012689 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_stg_users_user_id.980dfc1b77
+[0m15:57:32.018985 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_stg_users_user_id.980dfc1b77"
+[0m15:57:32.020053 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_stg_users_user_id.980dfc1b77
+[0m15:57:32.021412 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_stg_users_user_id.980dfc1b77"
+[0m15:57:32.022264 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_stg_users_user_id.980dfc1b77"
+[0m15:57:32.022591 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_users_user_id.980dfc1b77: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_stg_users_user_id.980dfc1b77"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select user_id
+from "postgres"."public_pipedrive_analytics"."stg_users"
+where user_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:32.022884 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.049557 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.026 seconds
+[0m15:57:32.050930 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_users_user_id.980dfc1b77: ROLLBACK
+[0m15:57:32.051827 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_users_user_id.980dfc1b77: Close
+[0m15:57:32.053347 [info ] [Thread-1 (]: 24 of 54 PASS not_null_stg_users_user_id ....................................... [[32mPASS[0m in 0.04s]
+[0m15:57:32.054597 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_stg_users_user_id.980dfc1b77
+[0m15:57:32.054918 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_stg_users_user_name.226879cc53
+[0m15:57:32.055194 [info ] [Thread-1 (]: 25 of 54 START test not_null_stg_users_user_name ............................... [RUN]
+[0m15:57:32.055893 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_stg_users_user_id.980dfc1b77, now test.enpal_assessment_project.not_null_stg_users_user_name.226879cc53)
+[0m15:57:32.056244 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_stg_users_user_name.226879cc53
+[0m15:57:32.062332 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_stg_users_user_name.226879cc53"
+[0m15:57:32.063104 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_stg_users_user_name.226879cc53
+[0m15:57:32.064429 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_stg_users_user_name.226879cc53"
+[0m15:57:32.065234 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_stg_users_user_name.226879cc53"
+[0m15:57:32.065587 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_users_user_name.226879cc53: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_stg_users_user_name.226879cc53"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select user_name
+from "postgres"."public_pipedrive_analytics"."stg_users"
+where user_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:32.066342 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.091029 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.025 seconds
+[0m15:57:32.092861 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_users_user_name.226879cc53: ROLLBACK
+[0m15:57:32.093797 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_stg_users_user_name.226879cc53: Close
+[0m15:57:32.094601 [info ] [Thread-1 (]: 25 of 54 PASS not_null_stg_users_user_name ..................................... [[32mPASS[0m in 0.04s]
+[0m15:57:32.095324 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_stg_users_user_name.226879cc53
+[0m15:57:32.095681 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.relationships_stg_activity_user_id__user_id__ref_stg_users_.ec42fb2f02
+[0m15:57:32.096128 [info ] [Thread-1 (]: 26 of 54 START test relationships_stg_activity_user_id__user_id__ref_stg_users_  [RUN]
+[0m15:57:32.096628 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_stg_users_user_name.226879cc53, now test.enpal_assessment_project.relationships_stg_activity_user_id__user_id__ref_stg_users_.ec42fb2f02)
+[0m15:57:32.096936 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.relationships_stg_activity_user_id__user_id__ref_stg_users_.ec42fb2f02
+[0m15:57:32.111132 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.relationships_stg_activity_user_id__user_id__ref_stg_users_.ec42fb2f02"
+[0m15:57:32.112790 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.relationships_stg_activity_user_id__user_id__ref_stg_users_.ec42fb2f02
+[0m15:57:32.114686 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.relationships_stg_activity_user_id__user_id__ref_stg_users_.ec42fb2f02"
+[0m15:57:32.115843 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.relationships_stg_activity_user_id__user_id__ref_stg_users_.ec42fb2f02"
+[0m15:57:32.116182 [debug] [Thread-1 (]: On test.enpal_assessment_project.relationships_stg_activity_user_id__user_id__ref_stg_users_.ec42fb2f02: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.relationships_stg_activity_user_id__user_id__ref_stg_users_.ec42fb2f02"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with child as (
+    select user_id as from_field
+    from "postgres"."public_pipedrive_analytics"."stg_activity"
+    where user_id is not null
+),
+
+parent as (
+    select user_id as to_field
+    from "postgres"."public_pipedrive_analytics"."stg_users"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:32.116457 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.147932 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.031 seconds
+[0m15:57:32.149304 [debug] [Thread-1 (]: On test.enpal_assessment_project.relationships_stg_activity_user_id__user_id__ref_stg_users_.ec42fb2f02: ROLLBACK
+[0m15:57:32.150383 [debug] [Thread-1 (]: On test.enpal_assessment_project.relationships_stg_activity_user_id__user_id__ref_stg_users_.ec42fb2f02: Close
+[0m15:57:32.151401 [info ] [Thread-1 (]: 26 of 54 PASS relationships_stg_activity_user_id__user_id__ref_stg_users_ ...... [[32mPASS[0m in 0.05s]
+[0m15:57:32.152084 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.relationships_stg_activity_user_id__user_id__ref_stg_users_.ec42fb2f02
+[0m15:57:32.152463 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.unique_stg_users_user_id.c2ff477e6b
+[0m15:57:32.152881 [info ] [Thread-1 (]: 27 of 54 START test unique_stg_users_user_id ................................... [RUN]
+[0m15:57:32.153622 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.relationships_stg_activity_user_id__user_id__ref_stg_users_.ec42fb2f02, now test.enpal_assessment_project.unique_stg_users_user_id.c2ff477e6b)
+[0m15:57:32.154022 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.unique_stg_users_user_id.c2ff477e6b
+[0m15:57:32.160013 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.unique_stg_users_user_id.c2ff477e6b"
+[0m15:57:32.160952 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.unique_stg_users_user_id.c2ff477e6b
+[0m15:57:32.162287 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.unique_stg_users_user_id.c2ff477e6b"
+[0m15:57:32.162990 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.unique_stg_users_user_id.c2ff477e6b"
+[0m15:57:32.163288 [debug] [Thread-1 (]: On test.enpal_assessment_project.unique_stg_users_user_id.c2ff477e6b: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.unique_stg_users_user_id.c2ff477e6b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    user_id as unique_field,
+    count(*) as n_records
+
+from "postgres"."public_pipedrive_analytics"."stg_users"
+where user_id is not null
+group by user_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:32.163553 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.177994 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.014 seconds
+[0m15:57:32.179256 [debug] [Thread-1 (]: On test.enpal_assessment_project.unique_stg_users_user_id.c2ff477e6b: ROLLBACK
+[0m15:57:32.180023 [debug] [Thread-1 (]: On test.enpal_assessment_project.unique_stg_users_user_id.c2ff477e6b: Close
+[0m15:57:32.180646 [info ] [Thread-1 (]: 27 of 54 PASS unique_stg_users_user_id ......................................... [[32mPASS[0m in 0.03s]
+[0m15:57:32.181301 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.unique_stg_users_user_id.c2ff477e6b
+[0m15:57:32.181656 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_seed_map_activity_stage_activity_type_key.19398dd019
+[0m15:57:32.182129 [info ] [Thread-1 (]: 28 of 54 START test not_null_seed_map_activity_stage_activity_type_key ......... [RUN]
+[0m15:57:32.183067 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.unique_stg_users_user_id.c2ff477e6b, now test.enpal_assessment_project.not_null_seed_map_activity_stage_activity_type_key.19398dd019)
+[0m15:57:32.183623 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_seed_map_activity_stage_activity_type_key.19398dd019
+[0m15:57:32.190004 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_seed_map_activity_stage_activity_type_key.19398dd019"
+[0m15:57:32.191352 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_seed_map_activity_stage_activity_type_key.19398dd019
+[0m15:57:32.192706 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_seed_map_activity_stage_activity_type_key.19398dd019"
+[0m15:57:32.193533 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_seed_map_activity_stage_activity_type_key.19398dd019"
+[0m15:57:32.193816 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_seed_map_activity_stage_activity_type_key.19398dd019: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_seed_map_activity_stage_activity_type_key.19398dd019"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select activity_type_key
+from "postgres"."public_pipedrive_analytics"."seed_map_activity_stage"
+where activity_type_key is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:32.194076 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.207576 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.013 seconds
+[0m15:57:32.209042 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_seed_map_activity_stage_activity_type_key.19398dd019: ROLLBACK
+[0m15:57:32.209825 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_seed_map_activity_stage_activity_type_key.19398dd019: Close
+[0m15:57:32.210443 [info ] [Thread-1 (]: 28 of 54 PASS not_null_seed_map_activity_stage_activity_type_key ............... [[32mPASS[0m in 0.03s]
+[0m15:57:32.211165 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_seed_map_activity_stage_activity_type_key.19398dd019
+[0m15:57:32.211542 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_seed_map_activity_stage_funnel_step.e81e4ca974
+[0m15:57:32.211973 [info ] [Thread-1 (]: 29 of 54 START test not_null_seed_map_activity_stage_funnel_step ............... [RUN]
+[0m15:57:32.212478 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_seed_map_activity_stage_activity_type_key.19398dd019, now test.enpal_assessment_project.not_null_seed_map_activity_stage_funnel_step.e81e4ca974)
+[0m15:57:32.212775 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_seed_map_activity_stage_funnel_step.e81e4ca974
+[0m15:57:32.220293 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_seed_map_activity_stage_funnel_step.e81e4ca974"
+[0m15:57:32.221655 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_seed_map_activity_stage_funnel_step.e81e4ca974
+[0m15:57:32.223444 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_seed_map_activity_stage_funnel_step.e81e4ca974"
+[0m15:57:32.224959 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_seed_map_activity_stage_funnel_step.e81e4ca974"
+[0m15:57:32.225587 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_seed_map_activity_stage_funnel_step.e81e4ca974: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_seed_map_activity_stage_funnel_step.e81e4ca974"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select funnel_step
+from "postgres"."public_pipedrive_analytics"."seed_map_activity_stage"
+where funnel_step is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:32.225918 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.240596 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.015 seconds
+[0m15:57:32.241920 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_seed_map_activity_stage_funnel_step.e81e4ca974: ROLLBACK
+[0m15:57:32.242845 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_seed_map_activity_stage_funnel_step.e81e4ca974: Close
+[0m15:57:32.243601 [info ] [Thread-1 (]: 29 of 54 PASS not_null_seed_map_activity_stage_funnel_step ..................... [[32mPASS[0m in 0.03s]
+[0m15:57:32.244817 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_seed_map_activity_stage_funnel_step.e81e4ca974
+[0m15:57:32.245451 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_seed_map_activity_stage_kpi_name.8d81f24300
+[0m15:57:32.246068 [info ] [Thread-1 (]: 30 of 54 START test not_null_seed_map_activity_stage_kpi_name .................. [RUN]
+[0m15:57:32.247056 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_seed_map_activity_stage_funnel_step.e81e4ca974, now test.enpal_assessment_project.not_null_seed_map_activity_stage_kpi_name.8d81f24300)
+[0m15:57:32.247618 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_seed_map_activity_stage_kpi_name.8d81f24300
+[0m15:57:32.253677 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_seed_map_activity_stage_kpi_name.8d81f24300"
+[0m15:57:32.254832 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_seed_map_activity_stage_kpi_name.8d81f24300
+[0m15:57:32.256546 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_seed_map_activity_stage_kpi_name.8d81f24300"
+[0m15:57:32.257807 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_seed_map_activity_stage_kpi_name.8d81f24300"
+[0m15:57:32.258172 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_seed_map_activity_stage_kpi_name.8d81f24300: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_seed_map_activity_stage_kpi_name.8d81f24300"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select kpi_name
+from "postgres"."public_pipedrive_analytics"."seed_map_activity_stage"
+where kpi_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:32.258474 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.275135 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.016 seconds
+[0m15:57:32.278193 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_seed_map_activity_stage_kpi_name.8d81f24300: ROLLBACK
+[0m15:57:32.279442 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_seed_map_activity_stage_kpi_name.8d81f24300: Close
+[0m15:57:32.280256 [info ] [Thread-1 (]: 30 of 54 PASS not_null_seed_map_activity_stage_kpi_name ........................ [[32mPASS[0m in 0.03s]
+[0m15:57:32.281186 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_seed_map_activity_stage_kpi_name.8d81f24300
+[0m15:57:32.281698 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.unique_seed_map_activity_stage_activity_type_key.f4c1ca8145
+[0m15:57:32.282232 [info ] [Thread-1 (]: 31 of 54 START test unique_seed_map_activity_stage_activity_type_key ........... [RUN]
+[0m15:57:32.282958 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_seed_map_activity_stage_kpi_name.8d81f24300, now test.enpal_assessment_project.unique_seed_map_activity_stage_activity_type_key.f4c1ca8145)
+[0m15:57:32.283426 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.unique_seed_map_activity_stage_activity_type_key.f4c1ca8145
+[0m15:57:32.292746 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.unique_seed_map_activity_stage_activity_type_key.f4c1ca8145"
+[0m15:57:32.296005 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.unique_seed_map_activity_stage_activity_type_key.f4c1ca8145
+[0m15:57:32.297936 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.unique_seed_map_activity_stage_activity_type_key.f4c1ca8145"
+[0m15:57:32.298917 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.unique_seed_map_activity_stage_activity_type_key.f4c1ca8145"
+[0m15:57:32.299376 [debug] [Thread-1 (]: On test.enpal_assessment_project.unique_seed_map_activity_stage_activity_type_key.f4c1ca8145: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.unique_seed_map_activity_stage_activity_type_key.f4c1ca8145"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    activity_type_key as unique_field,
+    count(*) as n_records
+
+from "postgres"."public_pipedrive_analytics"."seed_map_activity_stage"
+where activity_type_key is not null
+group by activity_type_key
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:32.299921 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.338887 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.039 seconds
+[0m15:57:32.340199 [debug] [Thread-1 (]: On test.enpal_assessment_project.unique_seed_map_activity_stage_activity_type_key.f4c1ca8145: ROLLBACK
+[0m15:57:32.341039 [debug] [Thread-1 (]: On test.enpal_assessment_project.unique_seed_map_activity_stage_activity_type_key.f4c1ca8145: Close
+[0m15:57:32.341848 [info ] [Thread-1 (]: 31 of 54 PASS unique_seed_map_activity_stage_activity_type_key ................. [[32mPASS[0m in 0.06s]
+[0m15:57:32.342565 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.unique_seed_map_activity_stage_activity_type_key.f4c1ca8145
+[0m15:57:32.342931 [debug] [Thread-1 (]: Began running node model.enpal_assessment_project.int_deal_change_stage
+[0m15:57:32.343426 [info ] [Thread-1 (]: 32 of 54 START sql view model public_pipedrive_analytics.int_deal_change_stage . [RUN]
+[0m15:57:32.343967 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.unique_seed_map_activity_stage_activity_type_key.f4c1ca8145, now model.enpal_assessment_project.int_deal_change_stage)
+[0m15:57:32.344293 [debug] [Thread-1 (]: Began compiling node model.enpal_assessment_project.int_deal_change_stage
+[0m15:57:32.346168 [debug] [Thread-1 (]: Writing injected SQL for node "model.enpal_assessment_project.int_deal_change_stage"
+[0m15:57:32.347437 [debug] [Thread-1 (]: Began executing node model.enpal_assessment_project.int_deal_change_stage
+[0m15:57:32.350194 [debug] [Thread-1 (]: Writing runtime sql for node "model.enpal_assessment_project.int_deal_change_stage"
+[0m15:57:32.352454 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.int_deal_change_stage"
+[0m15:57:32.352867 [debug] [Thread-1 (]: On model.enpal_assessment_project.int_deal_change_stage: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.int_deal_change_stage"} */
+
+  create view "postgres"."public_pipedrive_analytics"."int_deal_change_stage__dbt_tmp"
+    
+    
+  as (
+    SELECT
+	dc.deal_id,
+	dc.change_time                              AS reporting_time,
+	DATE_TRUNC('MONTH', dc.change_time)::DATE   AS month,
+	s.stage_name                                AS kpi_name,
+	s.stage_id::NUMERIC                         AS funnel_step
+FROM "postgres"."public_pipedrive_analytics"."stg_deal_changes" dc
+INNER JOIN "postgres"."public_pipedrive_analytics"."stg_stages" s
+	ON dc.new_value::INT = s.stage_id -- cast to INT since new_value is originally var_char. join to stages to get stage_name
+WHERE changed_field_key = 'stage_id' -- keep only stage-change events, ignore other field changes
+  );
+[0m15:57:32.353184 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.382831 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.029 seconds
+[0m15:57:32.384886 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.int_deal_change_stage"
+[0m15:57:32.385207 [debug] [Thread-1 (]: On model.enpal_assessment_project.int_deal_change_stage: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.int_deal_change_stage"} */
+alter table "postgres"."public_pipedrive_analytics"."int_deal_change_stage__dbt_tmp" rename to "int_deal_change_stage"
+[0m15:57:32.386182 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m15:57:32.387394 [debug] [Thread-1 (]: On model.enpal_assessment_project.int_deal_change_stage: COMMIT
+[0m15:57:32.387655 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.int_deal_change_stage"
+[0m15:57:32.387896 [debug] [Thread-1 (]: On model.enpal_assessment_project.int_deal_change_stage: COMMIT
+[0m15:57:32.391859 [debug] [Thread-1 (]: SQL status: COMMIT in 0.004 seconds
+[0m15:57:32.393465 [debug] [Thread-1 (]: Applying DROP to: "postgres"."public_pipedrive_analytics"."int_deal_change_stage__dbt_backup"
+[0m15:57:32.394217 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.int_deal_change_stage"
+[0m15:57:32.394477 [debug] [Thread-1 (]: On model.enpal_assessment_project.int_deal_change_stage: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.int_deal_change_stage"} */
+drop view if exists "postgres"."public_pipedrive_analytics"."int_deal_change_stage__dbt_backup" cascade
+[0m15:57:32.395305 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.001 seconds
+[0m15:57:32.396162 [debug] [Thread-1 (]: On model.enpal_assessment_project.int_deal_change_stage: Close
+[0m15:57:32.396725 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '67f647f8-7ac8-4329-a6d6-524d1b6fb984', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EAD3BF93D0>]}
+[0m15:57:32.397308 [info ] [Thread-1 (]: 32 of 54 OK created sql view model public_pipedrive_analytics.int_deal_change_stage  [[32mCREATE VIEW[0m in 0.05s]
+[0m15:57:32.398174 [debug] [Thread-1 (]: Finished running node model.enpal_assessment_project.int_deal_change_stage
+[0m15:57:32.398642 [debug] [Thread-1 (]: Began running node model.enpal_assessment_project.int_sales_call_activity
+[0m15:57:32.399038 [info ] [Thread-1 (]: 33 of 54 START sql view model public_pipedrive_analytics.int_sales_call_activity  [RUN]
+[0m15:57:32.399568 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.enpal_assessment_project.int_deal_change_stage, now model.enpal_assessment_project.int_sales_call_activity)
+[0m15:57:32.399891 [debug] [Thread-1 (]: Began compiling node model.enpal_assessment_project.int_sales_call_activity
+[0m15:57:32.403005 [debug] [Thread-1 (]: Writing injected SQL for node "model.enpal_assessment_project.int_sales_call_activity"
+[0m15:57:32.404811 [debug] [Thread-1 (]: Began executing node model.enpal_assessment_project.int_sales_call_activity
+[0m15:57:32.408213 [debug] [Thread-1 (]: Writing runtime sql for node "model.enpal_assessment_project.int_sales_call_activity"
+[0m15:57:32.409687 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.int_sales_call_activity"
+[0m15:57:32.410054 [debug] [Thread-1 (]: On model.enpal_assessment_project.int_sales_call_activity: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.int_sales_call_activity"} */
+
+  create view "postgres"."public_pipedrive_analytics"."int_sales_call_activity__dbt_tmp"
+    
+    
+  as (
+    SELECT
+	a.deal_id,
+	a.due_to                                AS reporting_time, -- due date used as a proxy for completion time, source has no actual completion timestamp
+	DATE_TRUNC('MONTH', a.due_to)::DATE     AS month,
+	am.kpi_name,
+	am.funnel_step
+FROM "postgres"."public_pipedrive_analytics"."stg_activity" a
+INNER JOIN "postgres"."public_pipedrive_analytics"."seed_map_activity_stage" am
+	ON a.activity_type_key = am.activity_type_key 
+WHERE a.done = true -- only completed sales calls count toward the funnel
+  );
+[0m15:57:32.410354 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.430879 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.020 seconds
+[0m15:57:32.433488 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.int_sales_call_activity"
+[0m15:57:32.434183 [debug] [Thread-1 (]: On model.enpal_assessment_project.int_sales_call_activity: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.int_sales_call_activity"} */
+alter table "postgres"."public_pipedrive_analytics"."int_sales_call_activity__dbt_tmp" rename to "int_sales_call_activity"
+[0m15:57:32.435643 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m15:57:32.437553 [debug] [Thread-1 (]: On model.enpal_assessment_project.int_sales_call_activity: COMMIT
+[0m15:57:32.437897 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.int_sales_call_activity"
+[0m15:57:32.438163 [debug] [Thread-1 (]: On model.enpal_assessment_project.int_sales_call_activity: COMMIT
+[0m15:57:32.446163 [debug] [Thread-1 (]: SQL status: COMMIT in 0.008 seconds
+[0m15:57:32.447636 [debug] [Thread-1 (]: Applying DROP to: "postgres"."public_pipedrive_analytics"."int_sales_call_activity__dbt_backup"
+[0m15:57:32.448224 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.int_sales_call_activity"
+[0m15:57:32.448519 [debug] [Thread-1 (]: On model.enpal_assessment_project.int_sales_call_activity: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.int_sales_call_activity"} */
+drop view if exists "postgres"."public_pipedrive_analytics"."int_sales_call_activity__dbt_backup" cascade
+[0m15:57:32.449601 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.001 seconds
+[0m15:57:32.450634 [debug] [Thread-1 (]: On model.enpal_assessment_project.int_sales_call_activity: Close
+[0m15:57:32.451212 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '67f647f8-7ac8-4329-a6d6-524d1b6fb984', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EAD3BF9130>]}
+[0m15:57:32.451842 [info ] [Thread-1 (]: 33 of 54 OK created sql view model public_pipedrive_analytics.int_sales_call_activity  [[32mCREATE VIEW[0m in 0.05s]
+[0m15:57:32.453381 [debug] [Thread-1 (]: Finished running node model.enpal_assessment_project.int_sales_call_activity
+[0m15:57:32.454049 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.accepted_values_int_deal_change_stage_funnel_step__1__2__3__4__5__6__7__8__9.f512f83815
+[0m15:57:32.454551 [info ] [Thread-1 (]: 34 of 54 START test accepted_values_int_deal_change_stage_funnel_step__1__2__3__4__5__6__7__8__9  [RUN]
+[0m15:57:32.455170 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.enpal_assessment_project.int_sales_call_activity, now test.enpal_assessment_project.accepted_values_int_deal_change_stage_funnel_step__1__2__3__4__5__6__7__8__9.f512f83815)
+[0m15:57:32.455510 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.accepted_values_int_deal_change_stage_funnel_step__1__2__3__4__5__6__7__8__9.f512f83815
+[0m15:57:32.465199 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.accepted_values_int_deal_change_stage_funnel_step__1__2__3__4__5__6__7__8__9.f512f83815"
+[0m15:57:32.466642 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.accepted_values_int_deal_change_stage_funnel_step__1__2__3__4__5__6__7__8__9.f512f83815
+[0m15:57:32.468160 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.accepted_values_int_deal_change_stage_funnel_step__1__2__3__4__5__6__7__8__9.f512f83815"
+[0m15:57:32.470586 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.accepted_values_int_deal_change_stage_funnel_step__1__2__3__4__5__6__7__8__9.f512f83815"
+[0m15:57:32.471443 [debug] [Thread-1 (]: On test.enpal_assessment_project.accepted_values_int_deal_change_stage_funnel_step__1__2__3__4__5__6__7__8__9.f512f83815: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.accepted_values_int_deal_change_stage_funnel_step__1__2__3__4__5__6__7__8__9.f512f83815"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        funnel_step as value_field,
+        count(*) as n_records
+
+    from "postgres"."public_pipedrive_analytics"."int_deal_change_stage"
+    group by funnel_step
+
+)
+
+select *
+from all_values
+where value_field not in (
+    '1','2','3','4','5','6','7','8','9'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:32.471739 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.495858 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.024 seconds
+[0m15:57:32.497491 [debug] [Thread-1 (]: On test.enpal_assessment_project.accepted_values_int_deal_change_stage_funnel_step__1__2__3__4__5__6__7__8__9.f512f83815: ROLLBACK
+[0m15:57:32.498350 [debug] [Thread-1 (]: On test.enpal_assessment_project.accepted_values_int_deal_change_stage_funnel_step__1__2__3__4__5__6__7__8__9.f512f83815: Close
+[0m15:57:32.499173 [info ] [Thread-1 (]: 34 of 54 PASS accepted_values_int_deal_change_stage_funnel_step__1__2__3__4__5__6__7__8__9  [[32mPASS[0m in 0.04s]
+[0m15:57:32.500272 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.accepted_values_int_deal_change_stage_funnel_step__1__2__3__4__5__6__7__8__9.f512f83815
+[0m15:57:32.500642 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.accepted_values_int_deal_change_stage_kpi_name__Lead_Generation__Qualified_lead__Needs_Assessment__Proposal_Quote_Preparation__Negotiation__Closing__Implementation_Onboarding__Follow_up_Customer_Success__Renewal_Expansion.604ab3485c
+[0m15:57:32.501258 [info ] [Thread-1 (]: 35 of 54 START test accepted_values_int_deal_change_stage_kpi_name__Lead_Generation__Qualified_lead__Needs_Assessment__Proposal_Quote_Preparation__Negotiation__Closing__Implementation_Onboarding__Follow_up_Customer_Success__Renewal_Expansion  [RUN]
+[0m15:57:32.502336 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.accepted_values_int_deal_change_stage_funnel_step__1__2__3__4__5__6__7__8__9.f512f83815, now test.enpal_assessment_project.accepted_values_int_deal_change_stage_kpi_name__Lead_Generation__Qualified_lead__Needs_Assessment__Proposal_Quote_Preparation__Negotiation__Closing__Implementation_Onboarding__Follow_up_Customer_Success__Renewal_Expansion.604ab3485c)
+[0m15:57:32.502743 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.accepted_values_int_deal_change_stage_kpi_name__Lead_Generation__Qualified_lead__Needs_Assessment__Proposal_Quote_Preparation__Negotiation__Closing__Implementation_Onboarding__Follow_up_Customer_Success__Renewal_Expansion.604ab3485c
+[0m15:57:32.531870 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.accepted_values_int_deal_change_stage_kpi_name__Lead_Generation__Qualified_lead__Needs_Assessment__Proposal_Quote_Preparation__Negotiation__Closing__Implementation_Onboarding__Follow_up_Customer_Success__Renewal_Expansion.604ab3485c"
+[0m15:57:32.533227 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.accepted_values_int_deal_change_stage_kpi_name__Lead_Generation__Qualified_lead__Needs_Assessment__Proposal_Quote_Preparation__Negotiation__Closing__Implementation_Onboarding__Follow_up_Customer_Success__Renewal_Expansion.604ab3485c
+[0m15:57:32.535107 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.accepted_values_int_deal_change_stage_kpi_name__Lead_Generation__Qualified_lead__Needs_Assessment__Proposal_Quote_Preparation__Negotiation__Closing__Implementation_Onboarding__Follow_up_Customer_Success__Renewal_Expansion.604ab3485c"
+[0m15:57:32.536361 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.accepted_values_int_deal_change_stage_kpi_name__Lead_Generation__Qualified_lead__Needs_Assessment__Proposal_Quote_Preparation__Negotiation__Closing__Implementation_Onboarding__Follow_up_Customer_Success__Renewal_Expansion.604ab3485c"
+[0m15:57:32.536978 [debug] [Thread-1 (]: On test.enpal_assessment_project.accepted_values_int_deal_change_stage_kpi_name__Lead_Generation__Qualified_lead__Needs_Assessment__Proposal_Quote_Preparation__Negotiation__Closing__Implementation_Onboarding__Follow_up_Customer_Success__Renewal_Expansion.604ab3485c: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.accepted_values_int_deal_change_stage_kpi_name__Lead_Generation__Qualified_lead__Needs_Assessment__Proposal_Quote_Preparation__Negotiation__Closing__Implementation_Onboarding__Follow_up_Customer_Success__Renewal_Expansion.604ab3485c"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        kpi_name as value_field,
+        count(*) as n_records
+
+    from "postgres"."public_pipedrive_analytics"."int_deal_change_stage"
+    group by kpi_name
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'Lead Generation','Qualified lead','Needs Assessment','Proposal/Quote Preparation','Negotiation','Closing','Implementation/Onboarding','Follow-up/Customer Success','Renewal/Expansion'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:32.537543 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.557464 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.020 seconds
+[0m15:57:32.558873 [debug] [Thread-1 (]: On test.enpal_assessment_project.accepted_values_int_deal_change_stage_kpi_name__Lead_Generation__Qualified_lead__Needs_Assessment__Proposal_Quote_Preparation__Negotiation__Closing__Implementation_Onboarding__Follow_up_Customer_Success__Renewal_Expansion.604ab3485c: ROLLBACK
+[0m15:57:32.559707 [debug] [Thread-1 (]: On test.enpal_assessment_project.accepted_values_int_deal_change_stage_kpi_name__Lead_Generation__Qualified_lead__Needs_Assessment__Proposal_Quote_Preparation__Negotiation__Closing__Implementation_Onboarding__Follow_up_Customer_Success__Renewal_Expansion.604ab3485c: Close
+[0m15:57:32.560551 [info ] [Thread-1 (]: 35 of 54 PASS accepted_values_int_deal_change_stage_kpi_name__Lead_Generation__Qualified_lead__Needs_Assessment__Proposal_Quote_Preparation__Negotiation__Closing__Implementation_Onboarding__Follow_up_Customer_Success__Renewal_Expansion  [[32mPASS[0m in 0.06s]
+[0m15:57:32.561259 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.accepted_values_int_deal_change_stage_kpi_name__Lead_Generation__Qualified_lead__Needs_Assessment__Proposal_Quote_Preparation__Negotiation__Closing__Implementation_Onboarding__Follow_up_Customer_Success__Renewal_Expansion.604ab3485c
+[0m15:57:32.561567 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_int_deal_change_stage_deal_id.01980cbdf7
+[0m15:57:32.562039 [info ] [Thread-1 (]: 36 of 54 START test not_null_int_deal_change_stage_deal_id ..................... [RUN]
+[0m15:57:32.563194 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.accepted_values_int_deal_change_stage_kpi_name__Lead_Generation__Qualified_lead__Needs_Assessment__Proposal_Quote_Preparation__Negotiation__Closing__Implementation_Onboarding__Follow_up_Customer_Success__Renewal_Expansion.604ab3485c, now test.enpal_assessment_project.not_null_int_deal_change_stage_deal_id.01980cbdf7)
+[0m15:57:32.563824 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_int_deal_change_stage_deal_id.01980cbdf7
+[0m15:57:32.569937 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_int_deal_change_stage_deal_id.01980cbdf7"
+[0m15:57:32.570736 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_int_deal_change_stage_deal_id.01980cbdf7
+[0m15:57:32.571979 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_int_deal_change_stage_deal_id.01980cbdf7"
+[0m15:57:32.572657 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_int_deal_change_stage_deal_id.01980cbdf7"
+[0m15:57:32.572930 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_deal_change_stage_deal_id.01980cbdf7: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_int_deal_change_stage_deal_id.01980cbdf7"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select deal_id
+from "postgres"."public_pipedrive_analytics"."int_deal_change_stage"
+where deal_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:32.573209 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.588181 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.015 seconds
+[0m15:57:32.589477 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_deal_change_stage_deal_id.01980cbdf7: ROLLBACK
+[0m15:57:32.590535 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_deal_change_stage_deal_id.01980cbdf7: Close
+[0m15:57:32.591457 [info ] [Thread-1 (]: 36 of 54 PASS not_null_int_deal_change_stage_deal_id ........................... [[32mPASS[0m in 0.03s]
+[0m15:57:32.592053 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_int_deal_change_stage_deal_id.01980cbdf7
+[0m15:57:32.592403 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_int_deal_change_stage_funnel_step.54dd225094
+[0m15:57:32.592816 [info ] [Thread-1 (]: 37 of 54 START test not_null_int_deal_change_stage_funnel_step ................. [RUN]
+[0m15:57:32.593366 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_int_deal_change_stage_deal_id.01980cbdf7, now test.enpal_assessment_project.not_null_int_deal_change_stage_funnel_step.54dd225094)
+[0m15:57:32.593661 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_int_deal_change_stage_funnel_step.54dd225094
+[0m15:57:32.599157 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_int_deal_change_stage_funnel_step.54dd225094"
+[0m15:57:32.600241 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_int_deal_change_stage_funnel_step.54dd225094
+[0m15:57:32.602032 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_int_deal_change_stage_funnel_step.54dd225094"
+[0m15:57:32.603346 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_int_deal_change_stage_funnel_step.54dd225094"
+[0m15:57:32.603825 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_deal_change_stage_funnel_step.54dd225094: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_int_deal_change_stage_funnel_step.54dd225094"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select funnel_step
+from "postgres"."public_pipedrive_analytics"."int_deal_change_stage"
+where funnel_step is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:32.604124 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.630742 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.026 seconds
+[0m15:57:32.632023 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_deal_change_stage_funnel_step.54dd225094: ROLLBACK
+[0m15:57:32.632960 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_deal_change_stage_funnel_step.54dd225094: Close
+[0m15:57:32.633605 [info ] [Thread-1 (]: 37 of 54 PASS not_null_int_deal_change_stage_funnel_step ....................... [[32mPASS[0m in 0.04s]
+[0m15:57:32.634191 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_int_deal_change_stage_funnel_step.54dd225094
+[0m15:57:32.635188 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_int_deal_change_stage_kpi_name.174246559b
+[0m15:57:32.635913 [info ] [Thread-1 (]: 38 of 54 START test not_null_int_deal_change_stage_kpi_name .................... [RUN]
+[0m15:57:32.637081 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_int_deal_change_stage_funnel_step.54dd225094, now test.enpal_assessment_project.not_null_int_deal_change_stage_kpi_name.174246559b)
+[0m15:57:32.637465 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_int_deal_change_stage_kpi_name.174246559b
+[0m15:57:32.642954 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_int_deal_change_stage_kpi_name.174246559b"
+[0m15:57:32.643884 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_int_deal_change_stage_kpi_name.174246559b
+[0m15:57:32.645246 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_int_deal_change_stage_kpi_name.174246559b"
+[0m15:57:32.646533 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_int_deal_change_stage_kpi_name.174246559b"
+[0m15:57:32.646986 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_deal_change_stage_kpi_name.174246559b: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_int_deal_change_stage_kpi_name.174246559b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select kpi_name
+from "postgres"."public_pipedrive_analytics"."int_deal_change_stage"
+where kpi_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:32.647293 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.668058 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.021 seconds
+[0m15:57:32.669512 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_deal_change_stage_kpi_name.174246559b: ROLLBACK
+[0m15:57:32.671197 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_deal_change_stage_kpi_name.174246559b: Close
+[0m15:57:32.672068 [info ] [Thread-1 (]: 38 of 54 PASS not_null_int_deal_change_stage_kpi_name .......................... [[32mPASS[0m in 0.04s]
+[0m15:57:32.672856 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_int_deal_change_stage_kpi_name.174246559b
+[0m15:57:32.673333 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_int_deal_change_stage_month.3e48bb12ad
+[0m15:57:32.673876 [info ] [Thread-1 (]: 39 of 54 START test not_null_int_deal_change_stage_month ....................... [RUN]
+[0m15:57:32.674463 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_int_deal_change_stage_kpi_name.174246559b, now test.enpal_assessment_project.not_null_int_deal_change_stage_month.3e48bb12ad)
+[0m15:57:32.674831 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_int_deal_change_stage_month.3e48bb12ad
+[0m15:57:32.679896 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_int_deal_change_stage_month.3e48bb12ad"
+[0m15:57:32.680694 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_int_deal_change_stage_month.3e48bb12ad
+[0m15:57:32.682023 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_int_deal_change_stage_month.3e48bb12ad"
+[0m15:57:32.683166 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_int_deal_change_stage_month.3e48bb12ad"
+[0m15:57:32.683503 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_deal_change_stage_month.3e48bb12ad: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_int_deal_change_stage_month.3e48bb12ad"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select month
+from "postgres"."public_pipedrive_analytics"."int_deal_change_stage"
+where month is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:32.683793 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.716520 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.033 seconds
+[0m15:57:32.717946 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_deal_change_stage_month.3e48bb12ad: ROLLBACK
+[0m15:57:32.718909 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_deal_change_stage_month.3e48bb12ad: Close
+[0m15:57:32.720538 [info ] [Thread-1 (]: 39 of 54 PASS not_null_int_deal_change_stage_month ............................. [[32mPASS[0m in 0.05s]
+[0m15:57:32.721267 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_int_deal_change_stage_month.3e48bb12ad
+[0m15:57:32.721578 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_int_deal_change_stage_reporting_time.031610a2d4
+[0m15:57:32.721932 [info ] [Thread-1 (]: 40 of 54 START test not_null_int_deal_change_stage_reporting_time .............. [RUN]
+[0m15:57:32.722383 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_int_deal_change_stage_month.3e48bb12ad, now test.enpal_assessment_project.not_null_int_deal_change_stage_reporting_time.031610a2d4)
+[0m15:57:32.722678 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_int_deal_change_stage_reporting_time.031610a2d4
+[0m15:57:32.728061 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_int_deal_change_stage_reporting_time.031610a2d4"
+[0m15:57:32.728870 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_int_deal_change_stage_reporting_time.031610a2d4
+[0m15:57:32.730163 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_int_deal_change_stage_reporting_time.031610a2d4"
+[0m15:57:32.730852 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_int_deal_change_stage_reporting_time.031610a2d4"
+[0m15:57:32.731136 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_deal_change_stage_reporting_time.031610a2d4: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_int_deal_change_stage_reporting_time.031610a2d4"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select reporting_time
+from "postgres"."public_pipedrive_analytics"."int_deal_change_stage"
+where reporting_time is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:32.731395 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.747410 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.016 seconds
+[0m15:57:32.748724 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_deal_change_stage_reporting_time.031610a2d4: ROLLBACK
+[0m15:57:32.749483 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_deal_change_stage_reporting_time.031610a2d4: Close
+[0m15:57:32.750649 [info ] [Thread-1 (]: 40 of 54 PASS not_null_int_deal_change_stage_reporting_time .................... [[32mPASS[0m in 0.03s]
+[0m15:57:32.751351 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_int_deal_change_stage_reporting_time.031610a2d4
+[0m15:57:32.751771 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.relationships_int_deal_change_stage_funnel_step__stage_id__ref_stg_stages_.5dfef2d4c7
+[0m15:57:32.752180 [info ] [Thread-1 (]: 41 of 54 START test relationships_int_deal_change_stage_funnel_step__stage_id__ref_stg_stages_  [RUN]
+[0m15:57:32.752756 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_int_deal_change_stage_reporting_time.031610a2d4, now test.enpal_assessment_project.relationships_int_deal_change_stage_funnel_step__stage_id__ref_stg_stages_.5dfef2d4c7)
+[0m15:57:32.753114 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.relationships_int_deal_change_stage_funnel_step__stage_id__ref_stg_stages_.5dfef2d4c7
+[0m15:57:32.765134 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.relationships_int_deal_change_stage_funnel_step__stage_id__ref_stg_stages_.5dfef2d4c7"
+[0m15:57:32.766254 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.relationships_int_deal_change_stage_funnel_step__stage_id__ref_stg_stages_.5dfef2d4c7
+[0m15:57:32.768189 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.relationships_int_deal_change_stage_funnel_step__stage_id__ref_stg_stages_.5dfef2d4c7"
+[0m15:57:32.770149 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.relationships_int_deal_change_stage_funnel_step__stage_id__ref_stg_stages_.5dfef2d4c7"
+[0m15:57:32.770580 [debug] [Thread-1 (]: On test.enpal_assessment_project.relationships_int_deal_change_stage_funnel_step__stage_id__ref_stg_stages_.5dfef2d4c7: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.relationships_int_deal_change_stage_funnel_step__stage_id__ref_stg_stages_.5dfef2d4c7"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with child as (
+    select funnel_step as from_field
+    from "postgres"."public_pipedrive_analytics"."int_deal_change_stage"
+    where funnel_step is not null
+),
+
+parent as (
+    select stage_id as to_field
+    from "postgres"."public_pipedrive_analytics"."stg_stages"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:32.770989 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.786894 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.016 seconds
+[0m15:57:32.788187 [debug] [Thread-1 (]: On test.enpal_assessment_project.relationships_int_deal_change_stage_funnel_step__stage_id__ref_stg_stages_.5dfef2d4c7: ROLLBACK
+[0m15:57:32.789359 [debug] [Thread-1 (]: On test.enpal_assessment_project.relationships_int_deal_change_stage_funnel_step__stage_id__ref_stg_stages_.5dfef2d4c7: Close
+[0m15:57:32.790426 [info ] [Thread-1 (]: 41 of 54 PASS relationships_int_deal_change_stage_funnel_step__stage_id__ref_stg_stages_  [[32mPASS[0m in 0.04s]
+[0m15:57:32.791353 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.relationships_int_deal_change_stage_funnel_step__stage_id__ref_stg_stages_.5dfef2d4c7
+[0m15:57:32.791698 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.accepted_values_int_sales_call_activity_funnel_step__2_1__3_1.d285909849
+[0m15:57:32.792146 [info ] [Thread-1 (]: 42 of 54 START test accepted_values_int_sales_call_activity_funnel_step__2_1__3_1  [RUN]
+[0m15:57:32.792797 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.relationships_int_deal_change_stage_funnel_step__stage_id__ref_stg_stages_.5dfef2d4c7, now test.enpal_assessment_project.accepted_values_int_sales_call_activity_funnel_step__2_1__3_1.d285909849)
+[0m15:57:32.793145 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.accepted_values_int_sales_call_activity_funnel_step__2_1__3_1.d285909849
+[0m15:57:32.798646 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.accepted_values_int_sales_call_activity_funnel_step__2_1__3_1.d285909849"
+[0m15:57:32.799872 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.accepted_values_int_sales_call_activity_funnel_step__2_1__3_1.d285909849
+[0m15:57:32.801407 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.accepted_values_int_sales_call_activity_funnel_step__2_1__3_1.d285909849"
+[0m15:57:32.803076 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.accepted_values_int_sales_call_activity_funnel_step__2_1__3_1.d285909849"
+[0m15:57:32.803387 [debug] [Thread-1 (]: On test.enpal_assessment_project.accepted_values_int_sales_call_activity_funnel_step__2_1__3_1.d285909849: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.accepted_values_int_sales_call_activity_funnel_step__2_1__3_1.d285909849"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        funnel_step as value_field,
+        count(*) as n_records
+
+    from "postgres"."public_pipedrive_analytics"."int_sales_call_activity"
+    group by funnel_step
+
+)
+
+select *
+from all_values
+where value_field not in (
+    '2.1','3.1'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:32.803666 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.824859 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.021 seconds
+[0m15:57:32.826398 [debug] [Thread-1 (]: On test.enpal_assessment_project.accepted_values_int_sales_call_activity_funnel_step__2_1__3_1.d285909849: ROLLBACK
+[0m15:57:32.827169 [debug] [Thread-1 (]: On test.enpal_assessment_project.accepted_values_int_sales_call_activity_funnel_step__2_1__3_1.d285909849: Close
+[0m15:57:32.827837 [info ] [Thread-1 (]: 42 of 54 PASS accepted_values_int_sales_call_activity_funnel_step__2_1__3_1 .... [[32mPASS[0m in 0.04s]
+[0m15:57:32.828467 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.accepted_values_int_sales_call_activity_funnel_step__2_1__3_1.d285909849
+[0m15:57:32.828811 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.accepted_values_int_sales_call_activity_kpi_name__Sales_Call_1__Sales_Call_2.3c0358f41c
+[0m15:57:32.829222 [info ] [Thread-1 (]: 43 of 54 START test accepted_values_int_sales_call_activity_kpi_name__Sales_Call_1__Sales_Call_2  [RUN]
+[0m15:57:32.829684 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.accepted_values_int_sales_call_activity_funnel_step__2_1__3_1.d285909849, now test.enpal_assessment_project.accepted_values_int_sales_call_activity_kpi_name__Sales_Call_1__Sales_Call_2.3c0358f41c)
+[0m15:57:32.829957 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.accepted_values_int_sales_call_activity_kpi_name__Sales_Call_1__Sales_Call_2.3c0358f41c
+[0m15:57:32.840772 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.accepted_values_int_sales_call_activity_kpi_name__Sales_Call_1__Sales_Call_2.3c0358f41c"
+[0m15:57:32.841931 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.accepted_values_int_sales_call_activity_kpi_name__Sales_Call_1__Sales_Call_2.3c0358f41c
+[0m15:57:32.843461 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.accepted_values_int_sales_call_activity_kpi_name__Sales_Call_1__Sales_Call_2.3c0358f41c"
+[0m15:57:32.844455 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.accepted_values_int_sales_call_activity_kpi_name__Sales_Call_1__Sales_Call_2.3c0358f41c"
+[0m15:57:32.844839 [debug] [Thread-1 (]: On test.enpal_assessment_project.accepted_values_int_sales_call_activity_kpi_name__Sales_Call_1__Sales_Call_2.3c0358f41c: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.accepted_values_int_sales_call_activity_kpi_name__Sales_Call_1__Sales_Call_2.3c0358f41c"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        kpi_name as value_field,
+        count(*) as n_records
+
+    from "postgres"."public_pipedrive_analytics"."int_sales_call_activity"
+    group by kpi_name
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'Sales Call 1','Sales Call 2'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:32.845155 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.874481 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.029 seconds
+[0m15:57:32.876150 [debug] [Thread-1 (]: On test.enpal_assessment_project.accepted_values_int_sales_call_activity_kpi_name__Sales_Call_1__Sales_Call_2.3c0358f41c: ROLLBACK
+[0m15:57:32.877293 [debug] [Thread-1 (]: On test.enpal_assessment_project.accepted_values_int_sales_call_activity_kpi_name__Sales_Call_1__Sales_Call_2.3c0358f41c: Close
+[0m15:57:32.878114 [info ] [Thread-1 (]: 43 of 54 PASS accepted_values_int_sales_call_activity_kpi_name__Sales_Call_1__Sales_Call_2  [[32mPASS[0m in 0.05s]
+[0m15:57:32.879089 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.accepted_values_int_sales_call_activity_kpi_name__Sales_Call_1__Sales_Call_2.3c0358f41c
+[0m15:57:32.879707 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_int_sales_call_activity_deal_id.5827a103f0
+[0m15:57:32.880231 [info ] [Thread-1 (]: 44 of 54 START test not_null_int_sales_call_activity_deal_id ................... [RUN]
+[0m15:57:32.880746 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.accepted_values_int_sales_call_activity_kpi_name__Sales_Call_1__Sales_Call_2.3c0358f41c, now test.enpal_assessment_project.not_null_int_sales_call_activity_deal_id.5827a103f0)
+[0m15:57:32.881038 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_int_sales_call_activity_deal_id.5827a103f0
+[0m15:57:32.887189 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_int_sales_call_activity_deal_id.5827a103f0"
+[0m15:57:32.888142 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_int_sales_call_activity_deal_id.5827a103f0
+[0m15:57:32.889561 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_int_sales_call_activity_deal_id.5827a103f0"
+[0m15:57:32.890417 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_int_sales_call_activity_deal_id.5827a103f0"
+[0m15:57:32.890762 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_sales_call_activity_deal_id.5827a103f0: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_int_sales_call_activity_deal_id.5827a103f0"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select deal_id
+from "postgres"."public_pipedrive_analytics"."int_sales_call_activity"
+where deal_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:32.891064 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.921430 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.030 seconds
+[0m15:57:32.922678 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_sales_call_activity_deal_id.5827a103f0: ROLLBACK
+[0m15:57:32.923592 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_sales_call_activity_deal_id.5827a103f0: Close
+[0m15:57:32.924231 [info ] [Thread-1 (]: 44 of 54 PASS not_null_int_sales_call_activity_deal_id ......................... [[32mPASS[0m in 0.04s]
+[0m15:57:32.925702 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_int_sales_call_activity_deal_id.5827a103f0
+[0m15:57:32.927203 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_int_sales_call_activity_funnel_step.1cacae6ef2
+[0m15:57:32.927623 [info ] [Thread-1 (]: 45 of 54 START test not_null_int_sales_call_activity_funnel_step ............... [RUN]
+[0m15:57:32.928146 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_int_sales_call_activity_deal_id.5827a103f0, now test.enpal_assessment_project.not_null_int_sales_call_activity_funnel_step.1cacae6ef2)
+[0m15:57:32.928469 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_int_sales_call_activity_funnel_step.1cacae6ef2
+[0m15:57:32.934079 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_int_sales_call_activity_funnel_step.1cacae6ef2"
+[0m15:57:32.936277 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_int_sales_call_activity_funnel_step.1cacae6ef2
+[0m15:57:32.937655 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_int_sales_call_activity_funnel_step.1cacae6ef2"
+[0m15:57:32.938447 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_int_sales_call_activity_funnel_step.1cacae6ef2"
+[0m15:57:32.938763 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_sales_call_activity_funnel_step.1cacae6ef2: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_int_sales_call_activity_funnel_step.1cacae6ef2"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select funnel_step
+from "postgres"."public_pipedrive_analytics"."int_sales_call_activity"
+where funnel_step is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:32.939045 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:32.968585 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.029 seconds
+[0m15:57:32.970154 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_sales_call_activity_funnel_step.1cacae6ef2: ROLLBACK
+[0m15:57:32.971124 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_sales_call_activity_funnel_step.1cacae6ef2: Close
+[0m15:57:32.972033 [info ] [Thread-1 (]: 45 of 54 PASS not_null_int_sales_call_activity_funnel_step ..................... [[32mPASS[0m in 0.04s]
+[0m15:57:32.973118 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_int_sales_call_activity_funnel_step.1cacae6ef2
+[0m15:57:32.973764 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_int_sales_call_activity_kpi_name.d9e50c59ff
+[0m15:57:32.974204 [info ] [Thread-1 (]: 46 of 54 START test not_null_int_sales_call_activity_kpi_name .................. [RUN]
+[0m15:57:32.974699 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_int_sales_call_activity_funnel_step.1cacae6ef2, now test.enpal_assessment_project.not_null_int_sales_call_activity_kpi_name.d9e50c59ff)
+[0m15:57:32.975012 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_int_sales_call_activity_kpi_name.d9e50c59ff
+[0m15:57:32.980766 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_int_sales_call_activity_kpi_name.d9e50c59ff"
+[0m15:57:32.981666 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_int_sales_call_activity_kpi_name.d9e50c59ff
+[0m15:57:32.983778 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_int_sales_call_activity_kpi_name.d9e50c59ff"
+[0m15:57:32.984736 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_int_sales_call_activity_kpi_name.d9e50c59ff"
+[0m15:57:32.985136 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_sales_call_activity_kpi_name.d9e50c59ff: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_int_sales_call_activity_kpi_name.d9e50c59ff"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select kpi_name
+from "postgres"."public_pipedrive_analytics"."int_sales_call_activity"
+where kpi_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:32.985447 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:33.001271 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.016 seconds
+[0m15:57:33.003629 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_sales_call_activity_kpi_name.d9e50c59ff: ROLLBACK
+[0m15:57:33.004736 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_sales_call_activity_kpi_name.d9e50c59ff: Close
+[0m15:57:33.005558 [info ] [Thread-1 (]: 46 of 54 PASS not_null_int_sales_call_activity_kpi_name ........................ [[32mPASS[0m in 0.03s]
+[0m15:57:33.006303 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_int_sales_call_activity_kpi_name.d9e50c59ff
+[0m15:57:33.006699 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_int_sales_call_activity_month.dca2fe0145
+[0m15:57:33.007099 [info ] [Thread-1 (]: 47 of 54 START test not_null_int_sales_call_activity_month ..................... [RUN]
+[0m15:57:33.007686 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_int_sales_call_activity_kpi_name.d9e50c59ff, now test.enpal_assessment_project.not_null_int_sales_call_activity_month.dca2fe0145)
+[0m15:57:33.008036 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_int_sales_call_activity_month.dca2fe0145
+[0m15:57:33.013261 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_int_sales_call_activity_month.dca2fe0145"
+[0m15:57:33.022858 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_int_sales_call_activity_month.dca2fe0145
+[0m15:57:33.024383 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_int_sales_call_activity_month.dca2fe0145"
+[0m15:57:33.025744 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_int_sales_call_activity_month.dca2fe0145"
+[0m15:57:33.026096 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_sales_call_activity_month.dca2fe0145: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_int_sales_call_activity_month.dca2fe0145"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select month
+from "postgres"."public_pipedrive_analytics"."int_sales_call_activity"
+where month is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:33.026382 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:33.040345 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.014 seconds
+[0m15:57:33.041721 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_sales_call_activity_month.dca2fe0145: ROLLBACK
+[0m15:57:33.042544 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_sales_call_activity_month.dca2fe0145: Close
+[0m15:57:33.043249 [info ] [Thread-1 (]: 47 of 54 PASS not_null_int_sales_call_activity_month ........................... [[32mPASS[0m in 0.04s]
+[0m15:57:33.044104 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_int_sales_call_activity_month.dca2fe0145
+[0m15:57:33.044436 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_int_sales_call_activity_reporting_time.e1867c1278
+[0m15:57:33.044821 [info ] [Thread-1 (]: 48 of 54 START test not_null_int_sales_call_activity_reporting_time ............ [RUN]
+[0m15:57:33.045369 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_int_sales_call_activity_month.dca2fe0145, now test.enpal_assessment_project.not_null_int_sales_call_activity_reporting_time.e1867c1278)
+[0m15:57:33.045711 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_int_sales_call_activity_reporting_time.e1867c1278
+[0m15:57:33.052481 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_int_sales_call_activity_reporting_time.e1867c1278"
+[0m15:57:33.053778 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_int_sales_call_activity_reporting_time.e1867c1278
+[0m15:57:33.055133 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_int_sales_call_activity_reporting_time.e1867c1278"
+[0m15:57:33.055975 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_int_sales_call_activity_reporting_time.e1867c1278"
+[0m15:57:33.056274 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_sales_call_activity_reporting_time.e1867c1278: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_int_sales_call_activity_reporting_time.e1867c1278"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select reporting_time
+from "postgres"."public_pipedrive_analytics"."int_sales_call_activity"
+where reporting_time is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:33.056557 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:33.071358 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.014 seconds
+[0m15:57:33.072641 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_sales_call_activity_reporting_time.e1867c1278: ROLLBACK
+[0m15:57:33.073601 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_int_sales_call_activity_reporting_time.e1867c1278: Close
+[0m15:57:33.074838 [info ] [Thread-1 (]: 48 of 54 PASS not_null_int_sales_call_activity_reporting_time .................. [[32mPASS[0m in 0.03s]
+[0m15:57:33.075826 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_int_sales_call_activity_reporting_time.e1867c1278
+[0m15:57:33.076622 [debug] [Thread-1 (]: Began running node model.enpal_assessment_project.rep_sales_funnel_monthly
+[0m15:57:33.077084 [info ] [Thread-1 (]: 49 of 54 START sql table model public_pipedrive_analytics.rep_sales_funnel_monthly  [RUN]
+[0m15:57:33.077618 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_int_sales_call_activity_reporting_time.e1867c1278, now model.enpal_assessment_project.rep_sales_funnel_monthly)
+[0m15:57:33.077942 [debug] [Thread-1 (]: Began compiling node model.enpal_assessment_project.rep_sales_funnel_monthly
+[0m15:57:33.079815 [debug] [Thread-1 (]: Writing injected SQL for node "model.enpal_assessment_project.rep_sales_funnel_monthly"
+[0m15:57:33.081574 [debug] [Thread-1 (]: Began executing node model.enpal_assessment_project.rep_sales_funnel_monthly
+[0m15:57:33.101665 [debug] [Thread-1 (]: Writing runtime sql for node "model.enpal_assessment_project.rep_sales_funnel_monthly"
+[0m15:57:33.104529 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.rep_sales_funnel_monthly"
+[0m15:57:33.104902 [debug] [Thread-1 (]: On model.enpal_assessment_project.rep_sales_funnel_monthly: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.rep_sales_funnel_monthly"} */
+
+  
+    
+
+  create  table "postgres"."public_pipedrive_analytics"."rep_sales_funnel_monthly__dbt_tmp"
+  
+  
+    as
+  
+  (
+    WITH cte_combined AS (
+    SELECT month, kpi_name, funnel_step, deal_id
+    FROM "postgres"."public_pipedrive_analytics"."int_deal_change_stage"
+
+    UNION ALL
+
+    SELECT month, kpi_name, funnel_step, deal_id
+    FROM "postgres"."public_pipedrive_analytics"."int_sales_call_activity"
+)
+
+SELECT
+    month,
+    kpi_name,
+    funnel_step,
+    COUNT (DISTINCT deal_id) AS deals_count
+FROM cte_combined
+GROUP BY month, kpi_name, funnel_step
+ORDER BY month, funnel_step
+  );
+  
+[0m15:57:33.105190 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:33.139989 [debug] [Thread-1 (]: SQL status: SELECT 128 in 0.035 seconds
+[0m15:57:33.144942 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.rep_sales_funnel_monthly"
+[0m15:57:33.145234 [debug] [Thread-1 (]: On model.enpal_assessment_project.rep_sales_funnel_monthly: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.rep_sales_funnel_monthly"} */
+alter table "postgres"."public_pipedrive_analytics"."rep_sales_funnel_monthly__dbt_tmp" rename to "rep_sales_funnel_monthly"
+[0m15:57:33.146450 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m15:57:33.147541 [debug] [Thread-1 (]: On model.enpal_assessment_project.rep_sales_funnel_monthly: COMMIT
+[0m15:57:33.147812 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.rep_sales_funnel_monthly"
+[0m15:57:33.148060 [debug] [Thread-1 (]: On model.enpal_assessment_project.rep_sales_funnel_monthly: COMMIT
+[0m15:57:33.150821 [debug] [Thread-1 (]: SQL status: COMMIT in 0.003 seconds
+[0m15:57:33.152337 [debug] [Thread-1 (]: Applying DROP to: "postgres"."public_pipedrive_analytics"."rep_sales_funnel_monthly__dbt_backup"
+[0m15:57:33.154323 [debug] [Thread-1 (]: Using postgres connection "model.enpal_assessment_project.rep_sales_funnel_monthly"
+[0m15:57:33.154606 [debug] [Thread-1 (]: On model.enpal_assessment_project.rep_sales_funnel_monthly: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "model.enpal_assessment_project.rep_sales_funnel_monthly"} */
+drop table if exists "postgres"."public_pipedrive_analytics"."rep_sales_funnel_monthly__dbt_backup" cascade
+[0m15:57:33.155381 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.001 seconds
+[0m15:57:33.156295 [debug] [Thread-1 (]: On model.enpal_assessment_project.rep_sales_funnel_monthly: Close
+[0m15:57:33.156807 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '67f647f8-7ac8-4329-a6d6-524d1b6fb984', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EAD32023F0>]}
+[0m15:57:33.157288 [info ] [Thread-1 (]: 49 of 54 OK created sql table model public_pipedrive_analytics.rep_sales_funnel_monthly  [[32mSELECT 128[0m in 0.08s]
+[0m15:57:33.158521 [debug] [Thread-1 (]: Finished running node model.enpal_assessment_project.rep_sales_funnel_monthly
+[0m15:57:33.159522 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_deals_count.4823926246
+[0m15:57:33.159836 [info ] [Thread-1 (]: 50 of 54 START test not_null_rep_sales_funnel_monthly_deals_count .............. [RUN]
+[0m15:57:33.160339 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.enpal_assessment_project.rep_sales_funnel_monthly, now test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_deals_count.4823926246)
+[0m15:57:33.160673 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_deals_count.4823926246
+[0m15:57:33.165440 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_deals_count.4823926246"
+[0m15:57:33.166441 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_deals_count.4823926246
+[0m15:57:33.167699 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_deals_count.4823926246"
+[0m15:57:33.168555 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_deals_count.4823926246"
+[0m15:57:33.168838 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_deals_count.4823926246: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_deals_count.4823926246"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select deals_count
+from "postgres"."public_pipedrive_analytics"."rep_sales_funnel_monthly"
+where deals_count is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:33.169160 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:33.188670 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.019 seconds
+[0m15:57:33.190567 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_deals_count.4823926246: ROLLBACK
+[0m15:57:33.191429 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_deals_count.4823926246: Close
+[0m15:57:33.192080 [info ] [Thread-1 (]: 50 of 54 PASS not_null_rep_sales_funnel_monthly_deals_count .................... [[32mPASS[0m in 0.03s]
+[0m15:57:33.192815 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_deals_count.4823926246
+[0m15:57:33.193324 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_funnel_step.9afb8dfa61
+[0m15:57:33.193855 [info ] [Thread-1 (]: 51 of 54 START test not_null_rep_sales_funnel_monthly_funnel_step .............. [RUN]
+[0m15:57:33.194413 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_deals_count.4823926246, now test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_funnel_step.9afb8dfa61)
+[0m15:57:33.194719 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_funnel_step.9afb8dfa61
+[0m15:57:33.200205 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_funnel_step.9afb8dfa61"
+[0m15:57:33.201364 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_funnel_step.9afb8dfa61
+[0m15:57:33.202927 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_funnel_step.9afb8dfa61"
+[0m15:57:33.203935 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_funnel_step.9afb8dfa61"
+[0m15:57:33.204229 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_funnel_step.9afb8dfa61: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_funnel_step.9afb8dfa61"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select funnel_step
+from "postgres"."public_pipedrive_analytics"."rep_sales_funnel_monthly"
+where funnel_step is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:33.204489 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:33.234467 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.030 seconds
+[0m15:57:33.236239 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_funnel_step.9afb8dfa61: ROLLBACK
+[0m15:57:33.237809 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_funnel_step.9afb8dfa61: Close
+[0m15:57:33.238534 [info ] [Thread-1 (]: 51 of 54 PASS not_null_rep_sales_funnel_monthly_funnel_step .................... [[32mPASS[0m in 0.04s]
+[0m15:57:33.239191 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_funnel_step.9afb8dfa61
+[0m15:57:33.239528 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_kpi_name.8e933976f0
+[0m15:57:33.239888 [info ] [Thread-1 (]: 52 of 54 START test not_null_rep_sales_funnel_monthly_kpi_name ................. [RUN]
+[0m15:57:33.240493 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_funnel_step.9afb8dfa61, now test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_kpi_name.8e933976f0)
+[0m15:57:33.240811 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_kpi_name.8e933976f0
+[0m15:57:33.246060 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_kpi_name.8e933976f0"
+[0m15:57:33.246903 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_kpi_name.8e933976f0
+[0m15:57:33.248213 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_kpi_name.8e933976f0"
+[0m15:57:33.248906 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_kpi_name.8e933976f0"
+[0m15:57:33.249291 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_kpi_name.8e933976f0: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_kpi_name.8e933976f0"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select kpi_name
+from "postgres"."public_pipedrive_analytics"."rep_sales_funnel_monthly"
+where kpi_name is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:33.249758 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:33.283090 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.033 seconds
+[0m15:57:33.284748 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_kpi_name.8e933976f0: ROLLBACK
+[0m15:57:33.286235 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_kpi_name.8e933976f0: Close
+[0m15:57:33.287064 [info ] [Thread-1 (]: 52 of 54 PASS not_null_rep_sales_funnel_monthly_kpi_name ....................... [[32mPASS[0m in 0.05s]
+[0m15:57:33.288311 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_kpi_name.8e933976f0
+[0m15:57:33.288647 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_month.d7af6eff7b
+[0m15:57:33.289232 [info ] [Thread-1 (]: 53 of 54 START test not_null_rep_sales_funnel_monthly_month .................... [RUN]
+[0m15:57:33.290037 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_kpi_name.8e933976f0, now test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_month.d7af6eff7b)
+[0m15:57:33.290348 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_month.d7af6eff7b
+[0m15:57:33.295804 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_month.d7af6eff7b"
+[0m15:57:33.296621 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_month.d7af6eff7b
+[0m15:57:33.297901 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_month.d7af6eff7b"
+[0m15:57:33.298672 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_month.d7af6eff7b"
+[0m15:57:33.298963 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_month.d7af6eff7b: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_month.d7af6eff7b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select month
+from "postgres"."public_pipedrive_analytics"."rep_sales_funnel_monthly"
+where month is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:33.299495 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:33.313413 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.014 seconds
+[0m15:57:33.314749 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_month.d7af6eff7b: ROLLBACK
+[0m15:57:33.315521 [debug] [Thread-1 (]: On test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_month.d7af6eff7b: Close
+[0m15:57:33.316242 [info ] [Thread-1 (]: 53 of 54 PASS not_null_rep_sales_funnel_monthly_month .......................... [[32mPASS[0m in 0.03s]
+[0m15:57:33.317026 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_month.d7af6eff7b
+[0m15:57:33.317642 [debug] [Thread-1 (]: Began running node test.enpal_assessment_project.test_unique_sales_funnel_grain,
+[0m15:57:33.318050 [info ] [Thread-1 (]: 54 of 54 START test test_unique_sales_funnel_grain, ............................ [RUN]
+[0m15:57:33.318579 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.enpal_assessment_project.not_null_rep_sales_funnel_monthly_month.d7af6eff7b, now test.enpal_assessment_project.test_unique_sales_funnel_grain,)
+[0m15:57:33.318905 [debug] [Thread-1 (]: Began compiling node test.enpal_assessment_project.test_unique_sales_funnel_grain,
+[0m15:57:33.321801 [debug] [Thread-1 (]: Writing injected SQL for node "test.enpal_assessment_project.test_unique_sales_funnel_grain,"
+[0m15:57:33.323345 [debug] [Thread-1 (]: Began executing node test.enpal_assessment_project.test_unique_sales_funnel_grain,
+[0m15:57:33.325053 [debug] [Thread-1 (]: Writing runtime sql for node "test.enpal_assessment_project.test_unique_sales_funnel_grain,"
+[0m15:57:33.326586 [debug] [Thread-1 (]: Using postgres connection "test.enpal_assessment_project.test_unique_sales_funnel_grain,"
+[0m15:57:33.326905 [debug] [Thread-1 (]: On test.enpal_assessment_project.test_unique_sales_funnel_grain,: /* {"app": "dbt", "dbt_version": "1.12.2", "profile_name": "enpal_assessment_project", "target_name": "dev", "node_id": "test.enpal_assessment_project.test_unique_sales_funnel_grain,"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- Test: rep_sales_funnel_monthly grain (month, kpi_name, funnel_step) must be unique
+
+SELECT
+    month,
+    kpi_name,
+    funnel_step,
+    COUNT(*) AS row_count
+FROM "postgres"."public_pipedrive_analytics"."rep_sales_funnel_monthly"
+GROUP BY month, kpi_name, funnel_step
+HAVING COUNT(*) > 1
+  
+  
+      
+    ) dbt_internal_test
+[0m15:57:33.327192 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:57:33.345085 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.018 seconds
+[0m15:57:33.346444 [debug] [Thread-1 (]: On test.enpal_assessment_project.test_unique_sales_funnel_grain,: ROLLBACK
+[0m15:57:33.347371 [debug] [Thread-1 (]: On test.enpal_assessment_project.test_unique_sales_funnel_grain,: Close
+[0m15:57:33.348364 [info ] [Thread-1 (]: 54 of 54 PASS test_unique_sales_funnel_grain, .................................. [[32mPASS[0m in 0.03s]
+[0m15:57:33.349337 [debug] [Thread-1 (]: Finished running node test.enpal_assessment_project.test_unique_sales_funnel_grain,
+[0m15:57:33.351159 [debug] [MainThread]: On master: COMMIT
+[0m15:57:33.351439 [debug] [MainThread]: Using postgres connection "master"
+[0m15:57:33.351671 [debug] [MainThread]: On master: COMMIT
+[0m15:57:33.351884 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m15:57:33.365338 [debug] [MainThread]: SQL status: COMMIT in 0.013 seconds
+[0m15:57:33.365780 [debug] [MainThread]: On master: Close
+[0m15:57:33.366603 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m15:57:33.366875 [debug] [MainThread]: Connection 'list_postgres' was properly closed.
+[0m15:57:33.367187 [debug] [MainThread]: Connection 'list_postgres_public_pipedrive_analytics' was properly closed.
+[0m15:57:33.367426 [debug] [MainThread]: Connection 'test.enpal_assessment_project.test_unique_sales_funnel_grain,' was properly closed.
+[0m15:57:33.368050 [info ] [MainThread]: 
+[0m15:57:33.368733 [info ] [MainThread]: Finished running 1 seed, 1 table model, 45 data tests, 7 view models in 0 hours 0 minutes and 2.59 seconds (2.59s).
+[0m15:57:33.375446 [debug] [MainThread]: Command end result
+[0m15:57:33.415162 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Gita\Desktop\enpal_assessment\dbt_enpal_assessment\target\manifest.json
+[0m15:57:33.419670 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Gita\Desktop\enpal_assessment\dbt_enpal_assessment\target\semantic_manifest.json
+[0m15:57:33.422192 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Gita\Desktop\enpal_assessment\dbt_enpal_assessment\target\osi_document.json
+[0m15:57:33.429333 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Gita\Desktop\enpal_assessment\dbt_enpal_assessment\target\run_results.json
+[0m15:57:33.429970 [info ] [MainThread]: 
+[0m15:57:33.430733 [info ] [MainThread]: [33mCompleted with 1 warning:[0m
+[0m15:57:33.431259 [info ] [MainThread]: 
+[0m15:57:33.431850 [warn ] [MainThread]: [[33mWARNING[0m]: in test test_unique_activity_id (tests\test_unique_activity_id.sql)
+[0m15:57:33.432446 [warn ] [MainThread]: [[33mWARNING[0m]: Got 11 results, configured to warn if != 0
+[0m15:57:33.432934 [info ] [MainThread]: 
+[0m15:57:33.433327 [info ] [MainThread]:   compiled code at target\compiled\enpal_assessment_project\tests\test_unique_activity_id.sql
+[0m15:57:33.433719 [info ] [MainThread]: 
+[0m15:57:33.434063 [info ] [MainThread]: Done. PASS=53 WARN=1 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=54
+[0m15:57:33.435765 [debug] [MainThread]: Command `dbt build` succeeded at 15:57:33.435683 after 3.49 seconds
+[0m15:57:33.436049 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EAD374B410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EACE3DA630>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EAD2CF7BF0>]}
+[0m15:57:33.436386 [debug] [MainThread]: Flushing usage events
+[0m15:57:34.075030 [debug] [MainThread]: An error was encountered while trying to flush usage events

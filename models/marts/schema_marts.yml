@@ -1,0 +1,21 @@
+version: 2
+
+models:
+ - name: rep_sales_funnel_monthly
+   description: >
+    Monthly view of the sales funnel, showing how many deals reached each
+    stage each month. Used to track pipeline health and conversion trends
+    over time.
+   columns:
+     - name: month
+       description: Calendar month the funnel event occurred in, used for monthly reporting.
+       tests: [not_null]
+     - name: kpi_name
+       description: Name of the funnel stage reached.
+       tests: [not_null]
+     - name: funnel_step
+       description: Numeric position of the stage within the sales funnel.
+       tests: [not_null]
+     - name: deals_count
+       description: Number of distinct deals that reached this funnel stage in the given month.
+       tests: [not_null]

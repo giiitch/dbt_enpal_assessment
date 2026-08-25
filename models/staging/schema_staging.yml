@@ -1,0 +1,89 @@
+version: 2
+
+models:
+ - name: stg_users
+   description: One row per user, with identity and contact details used to attribute deals and activities.
+   columns:
+     - name: user_id
+       description: Unique identifier of the user.
+       tests: [not_null, unique]
+     - name: user_name
+       description: Full name of the user.
+       tests: [not_null]
+     - name: user_email
+       description: Email address of the user.
+     - name: user_modified_datetime
+       description: Timestamp when the user record was last modified in the source system.
+
+
+ - name: stg_stages
+   description: One row per funnel stage, defining the stage names used across the sales funnel.
+   columns:
+     - name: stage_id
+       description: Unique identifier of the funnel stage.
+       tests: [not_null, unique]
+     - name: stage_name
+       description: Name of the funnel stage.
+       tests: [not_null]
+
+
+ - name: stg_activity_types
+   description: One row per activity type.
+   columns:
+     - name: activity_type_id
+       description: Unique identifier of the activity type.
+       tests: [not_null, unique]
+     - name: activity_type_name
+       description: Name of the activity type.
+       tests: [not_null]
+     - name: activity_active
+       description: Flag indicating whether the activity type is currently active.
+     - name: activity_type_key
+       description: Key used to join activity types to activity records.
+       tests: [not_null]
+
+
+ - name: stg_activity
+   description: One row per sales activity logged against a deal, the assigned user ID, and its completion status.
+   columns:
+     - name: activity_id
+       description: Unique identifier of the activity.
+       tests: [not_null]
+       # remove unique test due to known issue with 11 duplicate activity_id values. test done through singular test file.
+     - name: activity_type_key
+       description: Key identifying the type of activity performed.
+       tests: [not_null]
+     - name: user_id
+       description: Unique identifier of the user the activity is assigned to.
+       tests:
+         - not_null
+         - relationships:
+             arguments:
+               to: ref('stg_users')
+               field: user_id
+     - name: deal_id
+       description: Unique identifier of the deal.
+       tests: [not_null]
+     - name: done
+       description: Flag indicating whether the activity has been completed.
+       tests: [not_null]
+     - name: due_to
+       description: Due date/time for the activity.
+
+
+ - name: stg_deal_changes
+   description: >
+    One row per field change made to a deal, covering all changed fields.
+    Downstream models filter this to the stage_id changes relevant for funnel tracking.
+   columns:
+     - name: deal_id
+       description: Unique identifier of the deal.
+       tests: [not_null]
+     - name: change_time
+       description: Timestamp when the change occurred.
+       tests: [not_null]
+     - name: changed_field_key
+       description: Key of the field that was changed.
+       tests: [not_null]
+     - name: new_value
+       description: New value the field was changed to.
